@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velvet Recipes</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#fff7e6">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#fff7e6;--card:#fffdf8;--tx:#3d2a14;--mu:#8a7355;--bd:#f3e1bd;--ac:#c2570c;--acbg:#ffe9c7;--sg:#946200;--sgbg:#fff0b8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root[data-theme="dark-auto"]{--bg:#17101a;--card:#21172500;--tx:#f0e9f2;--mu:#a898ae;--bd:#3a2d40;--ac:#e08fb5;--acbg:#3a1e2e;--sg:#8fd0b0;--sgbg:#1d3328;--card:#211726;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17101a;--card:#211726;--tx:#f0e9f2;--mu:#a898ae;--bd:#3a2d40;--ac:#e08fb5;--acbg:#3a1e2e;--sg:#8fd0b0;--sgbg:#1d3328;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(rgba(194,87,12,.09) 1.3px,transparent 1.4px) 0 0/22px 22px,radial-gradient(circle at 10% 6%,#ffe0a3 0,transparent 36%),radial-gradient(circle at 92% 4%,#ffd2a1 0,transparent 32%),radial-gradient(circle at 85% 96%,#fff0a8 0,transparent 38%),var(--bg);background-attachment:fixed;color:var(--tx);font:16px/1.55 Georgia,"Iowan Old Style",serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 56px}
+h1{font-size:34px;line-height:1.1;margin:0 0 4px;color:var(--ac);letter-spacing:-.01em}
+.sub{color:var(--mu);font:14px system-ui,sans-serif;margin-bottom:18px}
+input{font:15px system-ui,sans-serif;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;width:100%;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.chip{font:13px system-ui,sans-serif;cursor:pointer;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:5px 13px}
+.chip.on{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:13px 16px}
+summary::-webkit-details-marker{display:none}
+.t{font-size:20px;font-weight:bold;line-height:1.25}
+.m{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;font:12px system-ui,sans-serif}
+.tag{background:var(--acbg);color:var(--ac);border-radius:6px;padding:2px 8px}
+.tag.s{background:var(--sgbg);color:var(--sg)}
+.body{padding:0 16px 16px;border-top:1px solid var(--bd)}
+h3{font-size:15px;margin:16px 0 6px;color:var(--ac)}
+ul,ol{margin:0;padding-left:22px}
+li{margin-bottom:4px}
+.note{white-space:pre-line;margin-top:14px;padding:10px 12px;background:var(--sgbg);border-radius:8px;font-size:14px}
+.rate{margin-left:10px;font-size:15px;letter-spacing:2px;color:var(--ac);white-space:nowrap}.photo{display:block;width:100%;height:auto;border-radius:10px;margin-top:14px}.remarks{white-space:pre-line;font-size:15px}
+.src{margin-top:12px;font:13px system-ui,sans-serif}.src a{color:var(--ac)}.tag.hs{background:transparent;border:1px solid var(--ac)}.chip.tg{border-style:dashed}
+.empty{text-align:center;color:var(--mu);padding:40px 12px;font:15px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<h1>Velvet Recipes</h1>
+<div class="sub" id="count">Wczytuję…</div>
+<input type="search" id="q" placeholder="Szukaj przepisu lub składnika">
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+</main>
+<script>
+var items=[],loaded=false,cat='',tag='',els={};
+['q','chips','list','count'].forEach(function(i){els[i]=document.getElementById(i)});
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function render(){
+  var cats=[];items.forEach(function(i){if(i.category&&cats.indexOf(i.category)<0)cats.push(i.category)});
+  if(cat&&cats.indexOf(cat)<0)cat='';
+  els.chips.textContent='';
+  if(cats.length)[''].concat(cats.sort(function(a,b){return a.localeCompare(b,'pl')})).forEach(function(c){var b=el('button','chip'+(c===cat?' on':''),c||'Wszystkie');b.onclick=function(){cat=c;render()};els.chips.appendChild(b)});
+  var tags=[];items.forEach(function(i){(i.tags||[]).forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)})});
+  if(tag&&tags.indexOf(tag)<0)tag='';
+  tags.sort(function(a,b){return a.localeCompare(b,'pl')}).forEach(function(t){var b=el('button','chip tg'+(t===tag?' on':''),'# '+t);b.onclick=function(){tag=(tag===t?'':t);render()};els.chips.appendChild(b)});
+  var q=els.q.value.trim().toLowerCase();
+  var v=items.filter(function(i){
+    if(cat&&i.category!==cat)return false;
+    if(tag&&(i.tags||[]).indexOf(tag)<0)return false;
+    return !q||((i.title||'')+' '+(i.ingredients||[]).join(' ')).toLowerCase().indexOf(q)>=0});
+  v.sort(function(a,b){return (a.title||'').localeCompare(b.title||'','pl')});
+  els.count.textContent=loaded?(items.length+' przepisów'+(v.length!==items.length?' · pokazano '+v.length:'')):'Wczytuję…';
+  els.list.textContent='';
+  if(loaded&&!items.length)els.list.appendChild(el('div','empty','Brak przepisów. Poproś Claude’a w czacie o dodanie pierwszego.'));
+  else if(loaded&&!v.length)els.list.appendChild(el('div','empty','Nic nie pasuje do wyszukiwania.'));
+  v.forEach(function(i){
+    var d=el('details'),s=el('summary');
+    var tt=el('div','t',i.title);
+    if(i.rating>=1&&i.rating<=3){var rs=el('span','rate','★'.repeat(i.rating)+'☆'.repeat(3-i.rating));rs.title='Ocena: '+i.rating+' z 3';rs.setAttribute('aria-label','Ocena '+i.rating+' z 3');tt.appendChild(rs)}
+    s.appendChild(tt);
+    var m=el('div','m');
+    if(i.category)m.appendChild(el('span','tag',i.category));
+    (i.tags||[]).forEach(function(t){m.appendChild(el('span','tag hs',t))});
+    if(i.time)m.appendChild(el('span','tag s',i.time));
+    if(i.servings)m.appendChild(el('span','tag s',i.servings));
+    if(m.childNodes.length)s.appendChild(m);
+    d.appendChild(s);
+    var b=el('div','body');
+    if(i.image&&/^(images\/[\w.-]+|https:\/\/)/.test(i.image)){var im=el('img','photo');im.src=i.image;im.alt=i.title;im.loading='lazy';b.appendChild(im)}
+    if(i.ingredients&&i.ingredients.length){b.appendChild(el('h3',null,'Składniki'));var u=el('ul');i.ingredients.forEach(function(x){u.appendChild(el('li',null,x))});b.appendChild(u)}
+    if(i.steps&&i.steps.length){b.appendChild(el('h3',null,'Przygotowanie'));var o=el('ol');i.steps.forEach(function(x){o.appendChild(el('li',null,x))});b.appendChild(o)}
+    if(i.notes)b.appendChild(el('div','note',i.notes));
+    if(i.remarks){b.appendChild(el('h3',null,'Uwagi'));b.appendChild(el('div','remarks',i.remarks))}
+    if(i.source&&/^https:\/\//.test(i.source)){var sc=el('div','src');var a=el('a',null,'Źródło: '+i.source.replace(/^https:\/\/(www\.)?/,'').split('/')[0]);a.href=i.source;a.target='_blank';a.rel='noopener';sc.appendChild(a);b.appendChild(sc)}
+    d.appendChild(b);els.list.appendChild(d)});
+}
+els.q.addEventListener('input',render);
+render();
+fetch('recipes.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){items=d;loaded=true;render()}).catch(function(){els.count.textContent='Nie udało się wczytać przepisów. Spróbuj odświeżyć stronę.'});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+</script>
+</body>
+</html>
