@@ -1,13 +1,56 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path
-        android:fillColor="#FFF7E6"
-        android:pathData="M54,54m-26,0a26,26 0,1,1 52,0a26,26 0,1,1 -52,0" />
-    <path
-        android:strokeColor="#C2570C"
-        android:strokeWidth="3"
-        android:pathData="M54,54m-16,0a16,16 0,1,1 32,0a16,16 0,1,1 -32,0" />
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.9"
+        android:scaleY="0.9"
+        android:translateY="4">
+
+        <!-- Korpus garnka -->
+        <path android:pathData="M32,52H76V68C76,75.73 69.73,82 62,82H46C38.27,82 32,75.73 32,68Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="54"
+                    android:startY="52"
+                    android:endX="54"
+                    android:endY="82"
+                    android:startColor="#7A2C04"
+                    android:endColor="#3E1502"
+                    android:type="linear" />
+            </aapt:attr>
+        </path>
+
+        <!-- Złoty pasek -->
+        <path
+            android:strokeColor="#8CFFC96B"
+            android:strokeWidth="1.2"
+            android:pathData="M32,66H76" />
+
+        <!-- Złota obręcz -->
+        <path
+            android:fillColor="#FFC96B"
+            android:pathData="M32.5,48H75.5A2.5,2.5 0,0 1,78 50.5V50.5A2.5,2.5 0,0 1,75.5 53H32.5A2.5,2.5 0,0 1,30 50.5V50.5A2.5,2.5 0,0 1,32.5 48Z" />
+
+        <!-- Uchwyty -->
+        <path
+            android:strokeColor="#FFC96B"
+            android:strokeWidth="2.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M32,56H26C22.5,56 22.5,62 26,62H32M76,56H82C85.5,56 85.5,62 82,62H76" />
+
+        <!-- Para -->
+        <path
+            android:strokeColor="#EBFFF7E6"
+            android:strokeWidth="2.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M45,45C41,40 49,36 45,31C42,27 47,24 45,21M54,45C50,39 58,35 54,29C51,24 56,21 54,16M63,45C59,40 67,36 63,31C60,27 65,24 63,21" />
+    </group>
 </vector>

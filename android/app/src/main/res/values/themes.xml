@@ -1,10 +1,9 @@
 <resources>
-    <color name="cream">#FFF7E6</color>
-    <color name="accent">#C2570C</color>
+    <color name="splash_bg">#C0600F</color>
     <style name="Theme.Velvet" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@color/cream</item>
-        <item name="android:statusBarColor">@color/cream</item>
-        <item name="android:navigationBarColor">@color/cream</item>
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
     </style>
 </resources>

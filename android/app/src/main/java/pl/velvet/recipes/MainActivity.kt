@@ -2,7 +2,12 @@ package pl.velvet.recipes
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -39,6 +44,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import kotlinx.coroutines.delay
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -68,14 +74,34 @@ private val SageBg = Color(0xFFFFF0B8)
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+        )
         setContent {
             MaterialTheme(
                 colorScheme = lightColorScheme(
                     primary = Accent, background = Bg, surface = CardBg, onSurface = Tx, onBackground = Tx,
                 )
-            ) { App() }
+            ) { AppRoot() }
         }
     }
+}
+
+@Composable
+fun AppRoot() {
+    var showSplash by rememberSaveable { mutableStateOf(true) }
+    if (showSplash) {
+        LaunchedEffect(Unit) {
+            delay(4000) // czas wyświetlania splasha (jak w VelvetHome)
+            showSplash = false
+        }
+    }
+    Crossfade(
+        targetState = showSplash,
+        animationSpec = tween(durationMillis = 1000, easing = SoftEasing),
+        label = "splash_to_home"
+    ) { splash -> if (splash) SplashScreen() else App() }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -111,22 +137,23 @@ fun App() {
             (q.isEmpty() || (it.title + " " + it.ingredients.joinToString(" ")).lowercase().contains(q))
     }.sortedWith { a, b -> collator.compare(a.title, b.title) }
 
-    Box(Modifier.fillMaxSize().background(Bg).statusBarsPadding()) {
+    Box(Modifier.fillMaxSize().background(AppBackground).statusBarsPadding()) {
         LazyColumn(
+            modifier = Modifier.fillMaxSize().navigationBarsPadding(),
             contentPadding = PaddingValues(16.dp, 12.dp, 16.dp, 40.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             item {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        "Velvet Recipes", color = Accent, fontSize = 32.sp, fontWeight = FontWeight.Bold,
+                        "Velvet Recipes", color = Bg, fontSize = 32.sp, fontWeight = FontWeight.Bold,
                         fontFamily = FontFamily.Serif, modifier = Modifier.weight(1f),
                     )
-                    TextButton(onClick = { reload++ }) { Text("Odśwież", color = Accent) }
+                    TextButton(onClick = { reload++ }) { Text("Odśwież", color = Bg) }
                 }
                 val line = status ?: (recipes.size.toString() + " przepisów" +
                     if (shown.size != recipes.size) " · pokazano ${shown.size}" else "")
-                Text(line, color = Muted, fontSize = 14.sp, modifier = Modifier.padding(bottom = 10.dp))
+                Text(line, color = Bg.copy(alpha = 0.85f), fontSize = 14.sp, modifier = Modifier.padding(bottom = 10.dp))
                 OutlinedTextField(
                     value = query, onValueChange = { query = it }, singleLine = true,
                     placeholder = { Text("Szukaj przepisu lub składnika") },
@@ -147,7 +174,7 @@ fun App() {
                 }
             }
             if (shown.isEmpty() && recipes.isNotEmpty()) {
-                item { Text("Nic nie pasuje do wyszukiwania.", color = Muted, modifier = Modifier.padding(24.dp)) }
+                item { Text("Nic nie pasuje do wyszukiwania.", color = Bg, modifier = Modifier.padding(24.dp)) }
             }
             items(shown, key = { it.id }) { RecipeCard(it) }
         }
@@ -161,10 +188,10 @@ private fun Chip(label: String, selected: Boolean, onClick: () -> Unit) {
         shape = RoundedCornerShape(999.dp),
         colors = FilterChipDefaults.filterChipColors(
             containerColor = CardBg, labelColor = Tx,
-            selectedContainerColor = Accent, selectedLabelColor = Bg,
+            selectedContainerColor = Color(0xFF4E1D03), selectedLabelColor = Bg,
         ),
         border = FilterChipDefaults.filterChipBorder(
-            enabled = true, selected = selected, borderColor = Border, selectedBorderColor = Accent,
+            enabled = true, selected = selected, borderColor = Border, selectedBorderColor = Color(0xFF4E1D03),
         ),
     )
 }
