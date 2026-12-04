@@ -12,8 +12,22 @@ android {
         applicationId = "pl.velvet.recipes"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
+        // Kolejny numer budowy na GitHubie, żeby każda wersja była nowsza od poprzedniej
+        versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
         versionName = "1.0"
+    }
+
+    // Stały klucz podpisu: dzięki niemu kolejne wersje aktualizują zainstalowaną aplikację
+    signingConfigs {
+        create("shared") {
+            storeFile = file("velvet.keystore")
+            storePassword = "velvet123"
+            keyAlias = "velvet"
+            keyPassword = "velvet123"
+        }
+    }
+    buildTypes {
+        getByName("debug") { signingConfig = signingConfigs.getByName("shared") }
     }
 
     buildFeatures { compose = true }
