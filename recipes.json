@@ -611,5 +611,27 @@
   "notes": "Moja wersja przepisu z aniagotuje.pl.\nMiód najlepiej dodawać, gdy napar jest już gorący, ale nie wrzący.\nZamiast czarnej herbaty możesz użyć rooibosu, zielonej lub owocowej (różne herbaty parzy się w różnych temperaturach).\nPo wypiciu części możesz dolać wrzątku i delikatnie rozgnieść owoce, żeby oddały resztę aromatu.",
   "source": "https://aniagotuje.pl/przepis/herbata-zimowa",
   "image": "images/herbata-zimowa.jpg"
+ },
+ {
+  "id": "chrupiace-tofu",
+  "title": "Chrupiące tofu",
+  "category": "Przekąski słone",
+  "tags": [
+   "Airfryer",
+   "Do spróbowania"
+  ],
+  "time": "15 min odsączania + 12–15 min pieczenia w 200°C",
+  "ingredients": [
+   "Twarde tofu – 1 kostka",
+   "Sos sojowy – 1 łyżka",
+   "Olej (np. sezamowy lub rzepakowy) – 1 łyżeczka",
+   "Skrobia kukurydziana lub ziemniaczana – 1–2 łyżki"
+  ],
+  "steps": [
+   "Odsącz tofu: owiń kostkę w ręcznik papierowy i przyciśnij czymś ciężkim na 15 minut. Pokrój w kostkę.",
+   "Wymieszaj tofu z sosem sojowym i olejem.",
+   "Obtocz każdy kawałek w skrobi (to sekret chrupkości).",
+   "Wrzuć do koszyka airfryera tak, aby kawałki nie leżały jedne na drugich, i piecz w 200°C przez 12–15 minut, potrząsając koszykiem w połowie czasu."
+  ]
  }
 ]
