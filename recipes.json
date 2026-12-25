@@ -979,5 +979,54 @@
   ],
   "time": "ok. 1 godz. + chłodzenie (minimum kilka godzin, najlepiej całą noc)",
   "title": "Śledzie pod pierzynką bez buraków"
+ },
+ {
+  "category": "Dania główne",
+  "id": "dorsz-pieczony-w-folii",
+  "ingredients": [
+   "Filety z dorsza bez skóry (świeże lub dobrze rozmrożone) – 600 g (4 kawałki)",
+   "Czosnek – 2 ząbki",
+   "Oliwa z oliwek – 3 łyżki (2 do marynaty, 1 na dno naczynia)",
+   "Sok z ½ cytryny lub limonki",
+   "Papryka słodka mielona – 1 łyżeczka",
+   "Sól – ½ łyżeczki, pieprz – ⅓ łyżeczki, szczypta chili (opcjonalnie)",
+   "Koperek lub natka pietruszki, posiekane – 2 łyżki",
+   "Żółta papryka – 1 (ok. 170 g), w paskach",
+   "Szpinak baby – 100 g",
+   "Pomidorki koktajlowe – 150 g",
+   "Masło klarowane – 1 łyżka",
+   "Plasterki cytryny – 4–5",
+   "Papier do pieczenia i folia aluminiowa",
+   "Na koniec: gruboziarnista sól, sok z cytryny lub limonki, szczypiorek"
+  ],
+  "kcal": {
+   "each": 270,
+   "eachLabel": "porcja (1/4)",
+   "note": "Z oliwą i masłem klarowanym; bez dodatku kaszy czy ryżu. Źródło podaje 136 kcal/100 g.",
+   "per100": 124,
+   "total": 1080,
+   "unit": "g",
+   "weight": 870
+  },
+  "notes": "Przepis połączony z trzech źródeł: baza i warzywa z aniagotuje.pl, zawijanie w folię i marynowanie z qchenne-inspiracje.pl, wskazówki jak nie wysuszyć ryby z tikkatango.pl.\nPodawanie: kasza kuskus, brązowy ryż, ziemniaki lub pieczywo; do tego sałata, rzodkiewka i ogórek.\nWariant z sosem: sos z dna naczynia zagotuj na patelni ze śmietanką 30%, odrobiną skrobi, cytryną i gałką muszkatołową.\nZamiast dorsza możesz użyć mintaja (piecz ok. 10 minut dłużej) lub miruny.\nMrożone filety bez rozmrażania piecz o ok. 50% dłużej.",
+  "rating": 0,
+  "servings": "4 porcje",
+  "source": "https://aniagotuje.pl/przepis/dorsz-pieczony",
+  "steps": [
+   "Mrożone filety rozmroź powoli w lodówce, najlepiej przez noc. Filety opłucz zimną wodą i bardzo dokładnie osusz ręcznikiem papierowym, żeby ryba się piekła, a nie dusiła.",
+   "W miseczce wymieszaj 2 łyżki oliwy, przeciśnięty czosnek, sok z cytryny lub limonki, paprykę, sól, pieprz, chili i połowę koperku. Natrzyj filety marynatą z obu stron.",
+   "Odstaw rybę do lodówki na 30–60 minut (może być dłużej, a marynatę można zrobić dzień wcześniej).",
+   "Nagrzej piekarnik do 180°C z termoobiegiem (bez termoobiegu 200°C góra/dół).",
+   "Na dno żaroodpornego naczynia wlej 1 łyżkę oliwy. Dodaj szpinak, całe pomidorki i paski papryki.",
+   "Na warzywach ułóż filety. Połóż na nich plasterki cytryny i kawałki masła klarowanego.",
+   "Przykryj naczynie arkuszem papieru do pieczenia, tak żeby dotykał ryby i warzyw, a na wierzch szczelnie nałóż folię aluminiową i dociśnij brzegi. Papier chroni rybę przed bezpośrednim kontaktem folii z cytryną.",
+   "Piecz ok. 20 minut. Filety cieńsze (ok. 1,5 cm) 12–15 minut, grubsze (3 cm) ok. 25 minut. W zwykłym piekarniku bez termoobiegu możesz dodać ok. 5 minut.",
+   "Zdejmij folię i papier. Jeśli chcesz zarumienić wierzch, piecz jeszcze 3–5 minut lub włącz na chwilę grill.",
+   "Sprawdź widelcem (nie nożem, żeby nie uciekły soki): ryba ma być jednolicie biała i łatwo się rozdzielać. Wewnątrz powinna mieć ok. 63°C. Lepiej wyjąć minutę za wcześnie, bo dochodzi jeszcze po wyjęciu.",
+   "Odstaw na 2 minuty, polej sosem z dna naczynia, posyp gruboziarnistą solą, skrop cytryną i posyp szczypiorkiem i resztą koperku."
+  ],
+  "tags": [],
+  "time": "20 min przygotowania + 30–60 min marynowania + ok. 20 min pieczenia",
+  "title": "Dorsz pieczony w folii z warzywami"
  }
 ]
