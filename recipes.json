@@ -502,9 +502,9 @@
    "Woda – 100 ml (do rozmieszania budyniu) oraz gorąca woda do rozcieńczenia w razie potrzeby"
   ],
   "kcal": {
-   "note": "Jedna porcja (wg przepisu 557 kcal).",
-   "per100": 111,
-   "total": 557,
+   "note": "Jedna porcja, przeliczona dla mleka 40 kcal/100 ml (źródło podaje 557 kcal).",
+   "per100": 107,
+   "total": 537,
    "unit": "g",
    "weight": 500
   },
