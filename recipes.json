@@ -156,9 +156,9 @@
    "Erytrytol – 30 g"
   ],
   "kcal": {
-   "note": "Wersja na mleku, bez dodatków. Na napoju kokosowym ok. 230 kcal, na owsianym ok. 300 kcal.",
-   "per100": 100,
-   "total": 300,
+   "note": "Wersja na mleku 40 kcal/100 ml, bez dodatków. Na napoju kokosowym ok. 230 kcal, na owsianym ok. 300 kcal.",
+   "per100": 93,
+   "total": 280,
    "unit": "g",
    "weight": 300
   },
@@ -179,9 +179,9 @@
    "Erytrytol – 30 g"
   ],
   "kcal": {
-   "note": "Wersja na mleku, bez dodatków. Na napoju kokosowym ok. 135 kcal, na owsianym ok. 170 kcal.",
-   "per100": 113,
-   "total": 170,
+   "note": "Wersja na mleku 40 kcal/100 ml, bez dodatków. Na napoju kokosowym ok. 135 kcal, na owsianym ok. 170 kcal.",
+   "per100": 107,
+   "total": 160,
    "unit": "g",
    "weight": 150
   },
@@ -619,11 +619,11 @@
    "Do podania (opcjonalnie): świeże owoce (borówki, maliny, truskawki), banan, jogurt naturalny lub grecki, miód, masło orzechowe, posiekane orzechy"
   ],
   "kcal": {
-   "each": 69,
+   "each": 68,
    "eachLabel": "placuszek (10–12 szt.)",
    "note": "Bez dodatków do podania (owoce, miód, masło orzechowe).",
-   "per100": 200,
-   "total": 760,
+   "per100": 196,
+   "total": 745,
    "unit": "g",
    "weight": 380
   },
@@ -708,8 +708,8 @@
    "each": 64,
    "eachLabel": "kulka (ok. 50 szt. po ok. 15 g)",
    "note": "Liczba kulek orientacyjna.",
-   "per100": 421,
-   "total": 3200,
+   "per100": 418,
+   "total": 3180,
    "unit": "g",
    "weight": 760
   },
