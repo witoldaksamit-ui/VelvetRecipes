@@ -9,6 +9,16 @@ import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
 
+data class Kcal(
+    val total: Int,
+    val weight: Int?,
+    val unit: String,
+    val per100: Int?,
+    val each: Int?,
+    val eachLabel: String?,
+    val note: String?,
+)
+
 data class Recipe(
     val id: String,
     val title: String,
@@ -23,6 +33,7 @@ data class Recipe(
     val notes: String?,
     val remarks: String?,
     val source: String?,
+    val kcal: Kcal?,
 )
 
 object Repo {
@@ -56,6 +67,18 @@ object Repo {
                 notes = o.str("notes"),
                 remarks = o.str("remarks"),
                 source = o.str("source")?.takeIf { it.startsWith("https://") },
+                kcal = o.optJSONObject("kcal")?.let { k ->
+                    val total = k.optInt("total", 0)
+                    if (total <= 0) null else Kcal(
+                        total = total,
+                        weight = k.optInt("weight", 0).takeIf { it > 0 },
+                        unit = k.str("unit") ?: "g",
+                        per100 = k.optInt("per100", 0).takeIf { it > 0 },
+                        each = k.optInt("each", 0).takeIf { it > 0 },
+                        eachLabel = k.str("eachLabel"),
+                        note = k.str("note"),
+                    )
+                },
             )
         }
     }

@@ -32,6 +32,7 @@ summary::-webkit-details-marker{display:none}
 h3{font-size:15px;margin:16px 0 6px;color:var(--ac)}
 ul,ol{margin:0;padding-left:22px}
 li{margin-bottom:4px}
+.kcal{margin-top:14px;padding:10px 12px;background:var(--acbg,#fdebd2);border-radius:8px;font-size:15px}.kcal h3{margin:0 0 6px}.kcal .kr{display:flex;justify-content:space-between;gap:12px;padding:2px 0}.kcal .kr b{white-space:nowrap}.kcal .kn{font-size:13px;color:var(--mu,#7a6a55);margin-top:6px}
 .note{white-space:pre-line;margin-top:14px;padding:10px 12px;background:var(--sgbg);border-radius:8px;font-size:14px}
 .rate{margin-left:10px;font-size:15px;letter-spacing:2px;color:var(--ac);white-space:nowrap}.photo{display:block;width:100%;height:auto;border-radius:10px;margin-top:14px}.remarks{white-space:pre-line;font-size:15px}
 .src{margin-top:12px;font:13px system-ui,sans-serif}.src a{color:var(--ac)}.tag.hs{background:transparent;border:1px solid var(--ac)}.chip.tg{border-style:dashed}
@@ -84,6 +85,14 @@ function render(){
     if(i.image&&/^(images\/[\w.-]+|https:\/\/)/.test(i.image)){var im=el('img','photo');im.src=i.image;im.alt=i.title;im.loading='lazy';b.appendChild(im)}
     if(i.ingredients&&i.ingredients.length){b.appendChild(el('h3',null,'Składniki'));var u=el('ul');i.ingredients.forEach(function(x){u.appendChild(el('li',null,x))});b.appendChild(u)}
     if(i.steps&&i.steps.length){b.appendChild(el('h3',null,'Przygotowanie'));var o=el('ol');i.steps.forEach(function(x){o.appendChild(el('li',null,x))});b.appendChild(o)}
+    if(i.kcal&&i.kcal.total){var k=i.kcal,kb=el('div','kcal'),u=k.unit||'g';kb.appendChild(el('h3',null,'Kalorie'));
+      var kr=function(a,v){var r=el('div','kr');r.appendChild(el('span',null,a));r.appendChild(el('b',null,'ok. '+v+' kcal'));kb.appendChild(r)};
+      kr('Cała potrawa',k.total);
+      if(k.per100)kr('Na 100 '+u,k.per100);
+      if(k.each)kr('Na '+(k.eachLabel||'sztukę'),k.each);
+      var kn=[];if(k.weight)kn.push('Masa po przygotowaniu ok. '+k.weight+' '+u+'.');if(k.note)kn.push(k.note);
+      if(kn.length)kb.appendChild(el('div','kn',kn.join(' ')));
+      b.appendChild(kb)}
     if(i.notes)b.appendChild(el('div','note',i.notes));
     if(i.remarks){b.appendChild(el('h3',null,'Uwagi'));b.appendChild(el('div','remarks',i.remarks))}
     if(i.source&&/^https:\/\//.test(i.source)){var sc=el('div','src');var a=el('a',null,'Źródło: '+i.source.replace(/^https:\/\/(www\.)?/,'').split('/')[0]);a.href=i.source;a.target='_blank';a.rel='noopener';sc.appendChild(a);b.appendChild(sc)}

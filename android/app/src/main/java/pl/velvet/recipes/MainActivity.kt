@@ -247,6 +247,7 @@ private fun RecipeCard(r: Recipe) {
                         Text("${i + 1}.  $s", color = Tx, modifier = Modifier.padding(bottom = 6.dp))
                     }
                 }
+                r.kcal?.let { KcalBox(it) }
                 r.notes?.let {
                     Text(
                         it, color = Tx, fontSize = 14.sp,
@@ -264,6 +265,28 @@ private fun RecipeCard(r: Recipe) {
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun KcalBox(k: Kcal) {
+    @Composable
+    fun Line(label: String, value: Int) {
+        Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+            Text(label, color = Tx, modifier = Modifier.weight(1f))
+            Text("ok. $value kcal", color = Tx, fontWeight = FontWeight.Bold)
+        }
+    }
+    Column(
+        Modifier.padding(top = 14.dp).fillMaxWidth()
+            .clip(RoundedCornerShape(8.dp)).background(AccentBg).padding(12.dp),
+    ) {
+        Text("Kalorie", color = Accent, fontSize = 15.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(bottom = 4.dp))
+        Line("Cała potrawa", k.total)
+        k.per100?.let { Line("Na 100 ${k.unit}", it) }
+        k.each?.let { Line("Na ${k.eachLabel ?: "sztukę"}", it) }
+        val info = listOfNotNull(k.weight?.let { "Masa po przygotowaniu ok. $it ${k.unit}." }, k.note).joinToString(" ")
+        if (info.isNotEmpty()) Text(info, color = Tx, fontSize = 13.sp, modifier = Modifier.padding(top = 6.dp))
     }
 }
 
