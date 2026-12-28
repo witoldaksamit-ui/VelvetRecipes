@@ -1028,5 +1028,48 @@
   "tags": [],
   "time": "20 min przygotowania + 30–60 min marynowania + ok. 20 min pieczenia",
   "title": "Dorsz pieczony w folii z warzywami"
+ },
+ {
+  "category": "Ciasta",
+  "id": "ciasto-snickers-bez-pieczenia",
+  "ingredients": [
+   "Herbatniki: petit beurre z ząbkami – 720 g",
+   "Masa budyniowa: mleko – 1 l",
+   "Masa budyniowa: żółtka – 2",
+   "Masa budyniowa: mąka pszenna – 3 pełne łyżki",
+   "Masa budyniowa: mąka ziemniaczana – 3 pełne łyżki",
+   "Masa budyniowa: cukier – ⅔ szklanki",
+   "Krem: miękkie masło lub masło roślinne – 200 g",
+   "Krem: masło orzechowe – 150 g",
+   "Krem: masa kajmakowa lub krówkowa o smaku waniliowym – 1 puszka (510 g), połowa do kremu, reszta na wierzch",
+   "Wierzch: smażone solone orzeszki ziemne – 70 g",
+   "Polewa: gorzka czekolada – 100 g",
+   "Polewa: olej roślinny – 2 łyżki"
+  ],
+  "kcal": {
+   "each": 404,
+   "eachLabel": "kawałek (1/24, ok. 125 g)",
+   "note": "Mleko liczone po 40 kcal/100 ml. Źródło nie podaje liczby porcji, przyjąłem 24 kawałki.",
+   "per100": 323,
+   "total": 9700,
+   "unit": "g",
+   "weight": 3000
+  },
+  "notes": "Najlepsze, gdy zrobisz je dzień wcześniej.\nJedną warstwę herbatników (1 paczkę) możesz zastąpić słonymi krakersami, jeśli lubisz bardziej słony smak.\nPrzepis z kwestiasmaku.com.",
+  "rating": 0,
+  "servings": "blacha ok. 25 × 36 cm",
+  "source": "https://www.kwestiasmaku.com/przepis/ciasto-snickers-bez-pieczenia",
+  "steps": [
+   "Budyń: odlej szklankę mleka i wymieszaj ją z żółtkami, oboma rodzajami mąki i cukrem. Resztę mleka zagotuj, wlej do niego przygotowaną mieszankę, energicznie mieszając, i gotuj do zgęstnienia.",
+   "Przelej budyń do czystej miski i całkowicie ostudź, przykrywając go folią tak, żeby dotykała powierzchni (nie powstanie kożuch).",
+   "Krem: miękkie masło ubijaj ok. 3 minut, aż się napuszy. Stopniowo dodawaj ostudzony budyń, cały czas ubijając. Na końcu dodaj połowę masy kajmakowej i całe masło orzechowe.",
+   "Formę wyłóż papierem do pieczenia. Układaj na przemian herbatniki i krem, aż powstaną 4–5 warstw.",
+   "Pozostałą masę kajmakową rozmiksuj, żeby była luźniejsza, i rozsmaruj na wierzchu.",
+   "Posyp posiekanymi orzeszkami. Czekoladę roztop z olejem i polej ciasto.",
+   "Schładzaj w lodówce, najlepiej całą noc."
+  ],
+  "tags": [],
+  "time": "Schładzanie w lodówce, najlepiej przez noc",
+  "title": "Ciasto Snickers bez pieczenia"
  }
 ]
