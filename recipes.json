@@ -1071,5 +1071,44 @@
   "tags": [],
   "time": "Schładzanie w lodówce, najlepiej przez noc",
   "title": "Ciasto Snickers bez pieczenia"
+ },
+ {
+  "category": "Ciasta",
+  "id": "brownie",
+  "ingredients": [
+   "Masło – 200 g",
+   "Gorzka czekolada – 200 g",
+   "Jajka – 3 (w temperaturze pokojowej)",
+   "Cukier – 250 g",
+   "Mąka pszenna – 135 g",
+   "Sól – szczypta",
+   "Na wierzch: gorzka czekolada – 50–100 g",
+   "Opcjonalnie: posiekane orzechy – 80–100 g"
+  ],
+  "kcal": {
+   "each": 235,
+   "eachLabel": "kawałek (1/20, ok. 47 g)",
+   "note": "Bez orzechów, z 75 g czekolady na wierzch. Z 90 g orzechów włoskich ok. 5300 kcal (ok. 265 kcal na kawałek).",
+   "per100": 495,
+   "total": 4700,
+   "unit": "g",
+   "weight": 950
+  },
+  "notes": "Brownie najlepsze jest wilgotne w środku, więc sprawdzenie patyczkiem może sugerować, że jest niedopieczone. Nie przepiekaj.\nOrzechy dodawaj na końcu, razem z mąką.\nPrzepis z kwestiasmaku.com.",
+  "rating": 0,
+  "servings": "20 porcji, mała forma ok. 21 × 28 cm",
+  "source": "https://www.kwestiasmaku.com/desery/ciasta/czekoladowe_brownie/przepis.html",
+  "steps": [
+   "Nagrzej piekarnik do 160°C. Formę wysmaruj masłem i wyłóż papierem do pieczenia.",
+   "Pokrojone masło i połamaną czekoladę rozpuść w rondelku na małym ogniu, mieszając. Odstaw z palnika.",
+   "Jajka ubij z cukrem. Dodaj roztopioną mieszankę masła i czekolady i wymieszaj na gładką masę.",
+   "Dodaj mąkę i sól (oraz orzechy, jeśli ich używasz) i wymieszaj na jednolite ciasto. Przełóż do formy i wyrównaj wierzch.",
+   "Dodatkową czekoladę posiekaj i posyp nią wierzch.",
+   "Piecz ok. 35 minut, aż ciasto lekko urośnie i na wierzchu utworzy się skorupka. W mniejszej formie wydłuż czas, w większej skróć.",
+   "Po ostudzeniu pokrój na małe kawałki."
+  ],
+  "tags": [],
+  "time": "Pieczenie ok. 35 min",
+  "title": "Brownie"
  }
 ]
