@@ -1433,5 +1433,149 @@
   ],
   "time": "10 min + 15–18 min pieczenia",
   "title": "Łosoś w folii z masłem czosnkowym i cytryną"
+ },
+ {
+  "category": "Śniadania",
+  "id": "wytrawna-owsianka-z-jajkiem-szpinakiem-i-pieczarkami",
+  "ingredients": [
+   "Płatki owsiane górskie – ½ szklanki (50 g)",
+   "Woda lub niesolony bulion – ok. 200 ml, plus do dolewania",
+   "Cebula – ½ (60 g)",
+   "Czosnek – 1 ząbek",
+   "Pieczarki – ok. 100 g (1,5 garści)",
+   "Szpinak mrożony – ½ szklanki (100 g)",
+   "Jajko – 1",
+   "Olej rzepakowy – 1 łyżka (10 g)",
+   "Sos sojowy – 1 łyżka",
+   "Pasta miso – 1 łyżeczka (opcjonalnie)",
+   "Sól, płatki chili – szczypta",
+   "Do posypania: dymka i sezam"
+  ],
+  "kcal": {
+   "note": "Wg źródła 431 kcal (bez miso, dymki i sezamu), z dodatkami ok. 450 kcal. Cała potrawa to 1 porcja.",
+   "per100": 112,
+   "total": 450,
+   "unit": "g",
+   "weight": 400
+  },
+  "notes": "Przepis z kalkulatorkalorii.net. Ilości płatków, warzyw i oleju są ze źródła, a ilość wody, miso i dodatków dobrałem sam.\nJeśli dolewasz bulion, użyj niesolonego, żeby nie przesolić.",
+  "rating": 0,
+  "servings": "1 porcja (ok. 400 g)",
+  "source": "https://kalkulatorkalorii.net/przepis/86731",
+  "steps": [
+   "Na patelni rozgrzej olej i smaż cebulę ok. 3 minuty.",
+   "Dodaj czosnek i pieczarki i smaż na średnim ogniu 4–5 minut. Dorzuć szpinak i smaż krótko, aż zmięknie. Dopraw solą i płatkami chili.",
+   "W tym czasie ugotuj owsiankę: płatki wsyp do rondelka z wodą i gotuj 3–4 minuty, często mieszając, do zgęstnienia. W razie potrzeby dolej wody lub bulionu.",
+   "Zdejmij owsiankę z ognia, dodaj pastę miso (jeśli używasz) i wymieszaj do rozpuszczenia. Spróbuj i w razie potrzeby dopraw sosem sojowym.",
+   "Na osobnej patelni z odrobiną oleju usmaż jajko do wybranego stopnia ścięcia żółtka i oprósz solą.",
+   "Owsiankę przełóż do miseczki, dodaj warzywa i jajko, posyp dymką i sezamem. Podawaj od razu."
+  ],
+  "tags": [],
+  "time": "15 min przygotowania + 15 min gotowania",
+  "title": "Wytrawna owsianka z jajkiem sadzonym, szpinakiem i pieczarkami"
+ },
+ {
+  "category": "Śniadania",
+  "id": "owsianka-ze-szpinakiem-i-jajkiem",
+  "ingredients": [
+   "Płatki owsiane – ½ szklanki (ok. 45 g)",
+   "Woda – ok. 250 ml",
+   "Szpinak – 8 łyżek (ok. 80 g)",
+   "Jajko – 1",
+   "Olej lub masło do smażenia – 1 łyżeczka (jeśli jajko sadzone)",
+   "Sól i pieprz"
+  ],
+  "kcal": {
+   "note": "Z jajkiem sadzonym na łyżeczce oleju. Cała potrawa to 1 porcja.",
+   "per100": 88,
+   "total": 300,
+   "unit": "g",
+   "weight": 340
+  },
+  "notes": "Przepis z innerbuddies.com. Źródło nie podaje ilości wody, więc przyjąłem 250 ml na ½ szklanki płatków. Przy gęstszej owsiance dolewaj wody po trochu.\nDobrze pasuje szczypta chili, trochę sera feta albo sezam.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "source": "https://www.innerbuddies.com/pl/pages/recipe/savory-oat-bowl-with-spinach-and-egg",
+  "steps": [
+   "W rondlu połącz płatki z wodą i doprowadź do wrzenia.",
+   "Zmniejsz ogień i gotuj na wolnym ogniu ok. 5 minut, od czasu do czasu mieszając.",
+   "W tym czasie na osobnej patelni zwiędnij szpinak na średnim ogniu.",
+   "Ugotuj jajko według uznania: na twardo, w koszulce lub sadzone.",
+   "Gdy owsianka będzie kremowa, dopraw solą i pieprzem.",
+   "Przełóż owsiankę do miseczki, posyp zwiędniętym szpinakiem i ułóż jajko."
+  ],
+  "tags": [],
+  "time": "10 min przygotowania + ok. 12 min gotowania",
+  "title": "Wytrawna owsianka ze szpinakiem i jajkiem"
+ },
+ {
+  "category": "Śniadania",
+  "id": "owsianka-z-jajkiem-i-pieczarkami",
+  "ingredients": [
+   "Płatki owsiane – ½ szklanki (ok. 45 g)",
+   "Woda – ok. 250 ml",
+   "Pieczarki – 4 sztuki (ok. 80 g)",
+   "Jajko – 1",
+   "Oliwa z oliwek – 2 łyżeczki",
+   "Sól – szczypta, czarny pieprz – szczypta",
+   "Świeże zioła (np. szczypiorek, natka) i opcjonalnie dodatkowe warzywa"
+  ],
+  "kcal": {
+   "note": "Cała potrawa to 1 porcja.",
+   "per100": 96,
+   "total": 355,
+   "unit": "g",
+   "weight": 370
+  },
+  "notes": "Przepis z innerbuddies.com. Źródło jest niespójne: podaje 1 porcję, ale w krokach dzieli owsiankę na dwie miski, a ilości (1 filiżanka płatków, 1 jajko, 4 pieczarki, 1 łyżka oliwy) pasują raczej do dwóch porcji. Przeliczyłem je na 1 porcję. Na 2 porcje podwój składniki.\nSzczypta soli i pieprzu jest w składnikach, ale źródło nie mówi, kiedy ją dodać.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "source": "https://www.innerbuddies.com/pl/pages/recipe/savory-oatmeal-with-egg-and-mushrooms",
+  "steps": [
+   "Płatki ugotuj w wodzie zgodnie z instrukcją na opakowaniu, aż będą kremowe. Dopraw solą i pieprzem.",
+   "Pieczarki pokrój. Na patelni rozgrzej oliwę na średnim ogniu i smaż pieczarki, aż nabiorą złocistobrązowego koloru.",
+   "Na drugiej patelni usmaż jajko tak, jak lubisz.",
+   "Owsiankę przełóż do miseczki. Na wierzchu ułóż smażone pieczarki, jajko i zioła, a jeśli chcesz, dodatkowe warzywa."
+  ],
+  "tags": [],
+  "time": "15 min przygotowania + 15 min gotowania",
+  "title": "Wytrawna owsianka z jajkiem i pieczarkami"
+ },
+ {
+  "category": "Śniadania",
+  "id": "kasza-gryczana-na-slono-z-jarzynami",
+  "ingredients": [
+   "Kasza gryczana – 100 g (1 woreczek)",
+   "Woda – ok. 200 ml",
+   "Masło – 2 łyżeczki do kaszy + 2 łyżeczki roztopionego do warzyw",
+   "Marchewka – 150 g",
+   "Fasolka szparagowa – 150 g",
+   "Bób (świeży lub mrożony) – 100 g",
+   "Sól",
+   "Opcjonalnie: zsiadłe mleko, ser biały (ok. 50 g), szczypiorek, zioła"
+  ],
+  "kcal": {
+   "each": 340,
+   "eachLabel": "porcja (1/2)",
+   "note": "Całość bez sera białego i zsiadłego mleka. Dodatkowe 50 g sera białego to ok. 65 kcal.",
+   "per100": 99,
+   "total": 680,
+   "unit": "g",
+   "weight": 690
+  },
+  "notes": "Przepis z Radia Kielce. Źródło nie podaje ilości, więc ilości kaszy i warzyw dobrałem sam.\nDobra na zimno do pracy. Można ją odgrzewać.\nBób możesz zastąpić zielonym groszkiem albo brokułem.",
+  "rating": 0,
+  "servings": "2 porcje",
+  "source": "https://radiokielce.pl/860138/letnie-wariacje-z-kasza-gryczana",
+  "steps": [
+   "Kaszę przepłucz i ugotuj na sypko z 2 łyżeczkami masła i szczyptą soli: zalej wodą, zagotuj, przykryj i gotuj na małym ogniu ok. 15 minut, aż woda się wchłonie. Odstaw pod przykryciem na 5 minut.",
+   "Osobno ugotuj warzywa: marchewkę pokrojoną w słupki lub plasterki, fasolkę (obciętą na końcach) i bób, każdy do miękkości, ale nie rozgotowany (ok. 8–10 minut).",
+   "Odcedź warzywa i polej świeżym roztopionym masłem.",
+   "Wymieszaj warzywa z kaszą.",
+   "Podawaj na ciepło po odgrzaniu albo w temperaturze pokojowej, np. ze zsiadłym mlekiem. Możesz dodać ser biały, szczypiorek lub zioła."
+  ],
+  "tags": [],
+  "time": "ok. 30 min",
+  "title": "Kasza gryczana na słono z jarzynami"
  }
 ]
