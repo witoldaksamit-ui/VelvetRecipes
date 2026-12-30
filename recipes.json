@@ -1148,5 +1148,196 @@
   "tags": [],
   "time": "ok. 15 min przygotowania + 35–40 min pieczenia",
   "title": "Warzywa pieczone z lazurem"
+ },
+ {
+  "category": "Sałatki",
+  "id": "salatka-kalafiorowa-z-suszonymi-pomidorami",
+  "ingredients": [
+   "Ugotowany kalafior – ¼–⅓ główki",
+   "Suszone pomidory – 2–4",
+   "Pomidorki koktajlowe – 5–7",
+   "Zioła prowansalskie – ¼ łyżeczki",
+   "Pieprz, sól",
+   "Oliwa – łyżeczka",
+   "Jogurt naturalny – 2–3 łyżki"
+  ],
+  "kcal": {
+   "note": "Cała potrawa to 1 porcja. Z suszonymi pomidorami z zalewy olejowej nieco więcej.",
+   "per100": 57,
+   "total": 190,
+   "unit": "g",
+   "weight": 335
+  },
+  "notes": "Pomidorki koktajlowe możesz zastąpić jednym dużym pomidorem, pokrojonym w grube kawałki.\nZ książki „Detoks cukrowy”, s. 84.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "steps": [
+   "Suszone pomidory posiekaj, pomidorki koktajlowe przekrój na pół. Kalafior podziel na różyczki.",
+   "Wszystkie składniki przełóż do miski i dobrze wymieszaj."
+  ],
+  "tags": [],
+  "title": "Sałatka kalafiorowa z suszonymi pomidorami"
+ },
+ {
+  "category": "Sałatki",
+  "id": "salatka-z-brazowym-ryzem",
+  "ingredients": [
+   "Brązowy ryż – 40–50 g",
+   "Ser typu feta w kostce – kawałek (ok. ⅙ opakowania)",
+   "Rukola lub roszponka – kilka garści",
+   "Ogórek małosolny lub kiszony – 1 duży",
+   "Pomidorki koktajlowe – kilka, lub mały pomidor",
+   "Cebula – ¼ małej (opcjonalnie)",
+   "Olej rzepakowy lub lniany – 1½ łyżki",
+   "Pestki słonecznika – łyżka",
+   "Pieprz ziołowy, szczypta soli",
+   "Koperek lub inne zioła"
+  ],
+  "kcal": {
+   "note": "Cała potrawa to 1 porcja (ryż 45 g suchego, feta ok. 33 g).",
+   "per100": 126,
+   "total": 530,
+   "unit": "g",
+   "weight": 420
+  },
+  "notes": "Pomidor możesz zastąpić rzodkiewkami lub zieloną papryką.\nZ książki „Detoks cukrowy”, s. 87.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "steps": [
+   "Ryż ugotuj według przepisu na opakowaniu i przelej zimną wodą. Połącz z pokrojonym serem i warzywami.",
+   "Dopraw do smaku. Możesz dodać kawałek cebuli pokrojonej w piórka."
+  ],
+  "tags": [],
+  "title": "Sałatka z brązowym ryżem"
+ },
+ {
+  "category": "Sałatki",
+  "id": "salatka-z-tunczykiem-i-ryzem",
+  "ingredients": [
+   "Suchy brązowy ryż – 50 g",
+   "Tuńczyk w sosie własnym lub w wodzie – ½ puszki",
+   "Różyczki brokułów – duża garść",
+   "Ogórek kiszony lub małosolny",
+   "Czerwona cebula – kawałek",
+   "Jogurt naturalny lub chudy serek kanapkowy – 2 łyżki",
+   "Mleko",
+   "Oliwa, olej rzepakowy lub lniany – łyżeczka",
+   "Sól i pieprz",
+   "Sałata, rukola lub kiełki – opcjonalnie"
+  ],
+  "kcal": {
+   "note": "Cała potrawa to 1 porcja (½ puszki tuńczyka to ok. 65 g ryby).",
+   "per100": 89,
+   "total": 370,
+   "unit": "g",
+   "weight": 415
+  },
+  "notes": "Ryż można zastąpić kaszą gryczaną lub pęczakiem jęczmiennym.\nZ książki „Detoks cukrowy”, s. 101.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "steps": [
+   "Ryż ugotuj według przepisu na opakowaniu. Odsącz i pozostaw do ostygnięcia.",
+   "Ugotuj brokuły w lekko osolonej wodzie. Dodaj do niej nieco mleka.",
+   "Ogórek i cebulę pokrój.",
+   "Oliwę wymieszaj z jogurtem lub serkiem.",
+   "Rybę opłucz na sitku i starannie osącz.",
+   "W salaterce wymieszaj dokładnie wszystkie składniki. Możesz dodać zieleninę: sałatę, rukolę, roszponkę lub kiełki."
+  ],
+  "tags": [],
+  "title": "Sałatka z tuńczykiem i ryżem"
+ },
+ {
+  "category": "Sałatki",
+  "id": "surowka-z-kiszonej-kapusty",
+  "ingredients": [
+   "Kiszona kapusta – spora garść",
+   "Marchewka – ¼ małej (opcjonalnie)",
+   "Drobno posiekana cebula – łyżka (opcjonalnie)",
+   "Olej rzepakowy – łyżeczka",
+   "Posiekana natka pietruszki lub koperek – łyżeczka"
+  ],
+  "kcal": {
+   "note": "Cała potrawa to 1 porcja.",
+   "per100": 56,
+   "total": 75,
+   "unit": "g",
+   "weight": 135
+  },
+  "notes": "Z książki „Detoks cukrowy”, s. 106.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "steps": [
+   "Marchewkę umyj, obierz i zetrzyj na tarce.",
+   "Składniki dokładnie wymieszaj."
+  ],
+  "tags": [],
+  "title": "Surówka z kiszonej kapusty"
+ },
+ {
+  "category": "Dania główne",
+  "id": "brokuly-z-feta-i-slonecznikiem",
+  "ingredients": [
+   "Ugotowane brokuły – miseczka",
+   "Ser typu feta – ok. 30 g",
+   "Pestki słonecznika – 1–2 łyżki",
+   "Oliwa – łyżeczka",
+   "Oregano, pieprz"
+  ],
+  "kcal": {
+   "note": "Cała potrawa to 1 porcja.",
+   "per100": 132,
+   "total": 265,
+   "unit": "g",
+   "weight": 200
+  },
+  "notes": "Z książki „Detoks cukrowy” (rozdział „Warzywa w roli głównej”).",
+  "rating": 0,
+  "servings": "1 porcja",
+  "steps": [
+   "Ser pokrój w kostkę lub pokrusz.",
+   "Brokuły podziel na mniejsze kawałki.",
+   "Wymieszaj wszystkie składniki i dopraw do smaku."
+  ],
+  "tags": [],
+  "title": "Brokuły z fetą i słonecznikiem"
+ },
+ {
+  "category": "Dania główne",
+  "id": "chili-wegetarianskie",
+  "ingredients": [
+   "Brązowy lub czerwony ryż (ewentualnie kasza) – 50–60 g",
+   "Czerwona nieduża cebula",
+   "Oliwki – 6–7",
+   "Krojone pomidory – mały kartonik",
+   "Oliwa – 2 łyżki",
+   "Czerwona fasola – puszka lub 220 g gotowanej",
+   "Słodka i ostra mielona papryka",
+   "Chili",
+   "Suszony tymianek – ¼ łyżeczki",
+   "Pieprz, sól",
+   "Kolendra – opcjonalnie"
+  ],
+  "kcal": {
+   "each": 383,
+   "eachLabel": "porcja (1/2)",
+   "note": "Z ryżem 55 g (suchego) na całość, jak w przepisie.",
+   "per100": 120,
+   "total": 765,
+   "unit": "g",
+   "weight": 640
+  },
+  "notes": "Z książki „Detoks cukrowy”, s. 136.",
+  "rating": 0,
+  "servings": "2 porcje",
+  "steps": [
+   "Ryż ugotuj według przepisu na opakowaniu.",
+   "Cebulę i oliwki posiekaj.",
+   "Na patelni rozgrzej łyżkę oliwy. Podsmaż cebulę i duś na małym ogniu z ¼ łyżeczki tymianku.",
+   "Dodaj oliwki, zalej pomidorami i duś na małym ogniu, co jakiś czas mieszając. Dopraw do smaku.",
+   "Gdy potrawa stanie się gęsta, dodaj resztę oliwy i opłukaną fasolę.",
+   "Duś jeszcze 1–2 minuty. Podawaj z ugotowanym ryżem."
+  ],
+  "tags": [],
+  "title": "Chili wegetariańskie"
  }
 ]
