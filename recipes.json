@@ -1110,5 +1110,43 @@
   "tags": [],
   "time": "Pieczenie ok. 35 min",
   "title": "Brownie"
+ },
+ {
+  "category": "Dania główne",
+  "id": "warzywa-pieczone-z-lazurem",
+  "ingredients": [
+   "Bataty – 300 g",
+   "Marchew – 300 g",
+   "Kalafior lub brokuł – 300 g",
+   "Czerwona cebula – 1 duża",
+   "Oliwa – 2 łyżki",
+   "Sól, pieprz, tymianek lub rozmaryn",
+   "Ser lazur (niebieski ser pleśniowy) – 100 g",
+   "Orzechy włoskie – 30 g",
+   "Miód – 1 łyżka (opcjonalnie)"
+  ],
+  "kcal": {
+   "each": 340,
+   "eachLabel": "porcja (1/4)",
+   "note": "Ser i orzechy dają prawie połowę kalorii. Z 60 g sera ok. 1210 kcal na całość.",
+   "per100": 145,
+   "total": 1350,
+   "unit": "g",
+   "weight": 930
+  },
+  "notes": "Lazur jest słony, więc warzywa dopraw oszczędnie.\nSer dodawaj dopiero na końcu, bo długo pieczony robi się gorzki i wysycha.\nDobrze pasuje też gruszka lub burak.",
+  "rating": 0,
+  "servings": "4 porcje",
+  "steps": [
+   "Nagrzej piekarnik do 200°C (180°C z termoobiegiem).",
+   "Bataty, marchew i cebulę pokrój w kawałki podobnej wielkości (kostka lub słupki ok. 2–3 cm). Kalafior podziel na różyczki.",
+   "Wymieszaj warzywa z oliwą, solą, pieprzem i ziołami. Rozłóż na blasze w jednej warstwie.",
+   "Piecz 30–35 minut, raz zamieszaj, aż warzywa się zarumienią i zmiękną. Kalafior lub brokuł możesz dodać po 10 minutach, żeby się nie rozgotowały.",
+   "Wyjmij blachę, rozkrusz lazur na gorące warzywa i włóż do piekarnika na 3–5 minut, aż ser zacznie się topić.",
+   "Posyp posiekanymi orzechami, polej miodem i podawaj od razu."
+  ],
+  "tags": [],
+  "time": "ok. 15 min przygotowania + 35–40 min pieczenia",
+  "title": "Warzywa pieczone z lazurem"
  }
 ]
