@@ -1339,5 +1339,77 @@
   ],
   "tags": [],
   "title": "Chili wegetariańskie"
+ },
+ {
+  "category": "Dania główne",
+  "id": "losos-z-marynata-miodowo-musztardowa",
+  "ingredients": [
+   "Filety z łososia (ze skórą lub bez) – 4 po ok. 150 g",
+   "Musztarda Dijon lub sarepska – 2 łyżki",
+   "Miód – 2 łyżki",
+   "Sos sojowy – 1 łyżka",
+   "Oliwa – 1 łyżka",
+   "Czosnek – 2 ząbki, przeciśnięte",
+   "Sok z ½ cytryny",
+   "Sól i pieprz",
+   "Koperek lub natka pietruszki – do podania"
+  ],
+  "kcal": {
+   "each": 385,
+   "eachLabel": "porcja (1/4)",
+   "note": "Łosoś ma ok. 200 kcal/100 g surowego.",
+   "per100": 296,
+   "total": 1540,
+   "unit": "g",
+   "weight": 520
+  },
+  "notes": "Podawaj z ryżem, ziemniakami lub pieczonymi warzywami.",
+  "rating": 0,
+  "servings": "4 porcje",
+  "steps": [
+   "Wymieszaj wszystkie składniki marynaty.",
+   "Filety osusz papierowym ręcznikiem, ułóż w naczyniu lub na blasze z papierem do pieczenia i obtocz marynatą. Odstaw na 15–30 minut (może być do 2 godzin w lodówce).",
+   "Nagrzej piekarnik do 200°C (180°C z termoobiegiem).",
+   "Piecz 12–15 minut, zależnie od grubości. Na ostatnie 2 minuty możesz włączyć grill, żeby glazura się skarmelizowała.",
+   "Łosoś jest gotowy, gdy daje się rozdzielić widelcem, ale w środku jest jeszcze lekko wilgotny (ok. 55–60°C). Posyp ziołami i podawaj."
+  ],
+  "tags": [],
+  "time": "10 min + 15–30 min marynowania + 12–15 min pieczenia",
+  "title": "Łosoś z marynatą miodowo-musztardową"
+ },
+ {
+  "category": "Dania główne",
+  "id": "losos-w-folii-z-maslem-czosnkowym",
+  "ingredients": [
+   "Filety z łososia – 4 po ok. 150 g",
+   "Masło – 40 g, miękkie",
+   "Czosnek – 2 ząbki",
+   "Koperek – 2 łyżki posiekanego",
+   "Sok i skórka z ½ cytryny, do tego kilka plasterków",
+   "Sól i pieprz",
+   "Folia aluminiowa i papier do pieczenia"
+  ],
+  "kcal": {
+   "each": 390,
+   "eachLabel": "porcja (1/4)",
+   "note": "Łosoś ma ok. 200 kcal/100 g surowego.",
+   "per100": 300,
+   "total": 1560,
+   "unit": "g",
+   "weight": 520
+  },
+  "notes": "Papier pod folią chroni rybę przed bezpośrednim kontaktem folii z cytryną.\nMniej kalorii: zmniejsz masło do 20 g lub użyj chudszej ryby, np. dorsza.",
+  "rating": 0,
+  "servings": "4 porcje",
+  "steps": [
+   "Nagrzej piekarnik do 180°C. Masło utrzyj z czosnkiem, koperkiem, skórką i sokiem z cytryny, solą i pieprzem.",
+   "Każdy filet połóż na kawałku folii aluminiowej z papierem do pieczenia na spodzie, przypraw solą i pieprzem i posmaruj masłem. Na wierzchu ułóż plasterki cytryny.",
+   "Zawiń folię szczelnie, jak paczuszkę.",
+   "Piecz 15–18 minut. Na koniec rozchyl folię i piecz jeszcze 3 minuty, żeby wierzch lekko się zrumienił.",
+   "Podawaj z sosem z folii, ziemniakami, ryżem lub pieczonymi warzywami."
+  ],
+  "tags": [],
+  "time": "10 min + 15–18 min pieczenia",
+  "title": "Łosoś w folii z masłem czosnkowym i cytryną"
  }
 ]
