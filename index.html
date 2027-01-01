@@ -24,6 +24,7 @@ input{font:15px system-ui,sans-serif;color:var(--tx);background:var(--card);bord
 details{background:var(--card);border:1px solid var(--bd);border-radius:12px;margin-bottom:10px}
 summary{cursor:pointer;list-style:none;padding:13px 16px}
 summary::-webkit-details-marker{display:none}
+.num{font-size:.7em;font-weight:600;color:var(--mu,#7a6a55);margin-right:7px;vertical-align:middle}
 .t{font-size:20px;font-weight:bold;line-height:1.25}
 .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;font:12px system-ui,sans-serif}
 .tag{background:var(--acbg);color:var(--ac);border-radius:6px;padding:2px 8px}
@@ -72,6 +73,7 @@ function render(){
   v.forEach(function(i){
     var d=el('details'),s=el('summary');
     var tt=el('div','t',i.title);
+    if(i.num){var nb=el('span','num','#'+i.num);tt.insertBefore(nb,tt.firstChild)}
     if(i.rating>=1&&i.rating<=3){var rs=el('span','rate','★'.repeat(i.rating)+'☆'.repeat(3-i.rating));rs.title='Ocena: '+i.rating+' z 3';rs.setAttribute('aria-label','Ocena '+i.rating+' z 3');tt.appendChild(rs)}
     s.appendChild(tt);
     var m=el('div','m');

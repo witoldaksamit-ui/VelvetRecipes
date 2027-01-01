@@ -34,6 +34,7 @@ data class Recipe(
     val remarks: String?,
     val source: String?,
     val kcal: Kcal?,
+    val num: Int?,
 )
 
 object Repo {
@@ -67,6 +68,7 @@ object Repo {
                 notes = o.str("notes"),
                 remarks = o.str("remarks"),
                 source = o.str("source")?.takeIf { it.startsWith("https://") },
+                num = o.optInt("num", 0).takeIf { it > 0 },
                 kcal = o.optJSONObject("kcal")?.let { k ->
                     val total = k.optInt("total", 0)
                     if (total <= 0) null else Kcal(

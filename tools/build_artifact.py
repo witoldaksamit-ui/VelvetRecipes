@@ -9,6 +9,14 @@ out = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/artifact'
 os.makedirs(out, exist_ok=True)
 
 data = json.load(open(os.path.join(root, 'recipes.json'), encoding='utf8'))
+# każdy przepis dostaje stały numer (pole num); nowe przepisy dostają kolejny wolny numer
+_n = max([r.get('num', 0) for r in data] + [0])
+_changed = False
+for r in data:
+    if not r.get('num'):
+        _n += 1; r['num'] = _n; _changed = True
+if _changed:
+    json.dump(data, open(os.path.join(root, 'recipes.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1, sort_keys=True)
 for r in data:
     img = r.get('image')
     if img and not img.startswith(('https://', 'data:')):

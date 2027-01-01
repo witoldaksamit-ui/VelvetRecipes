@@ -210,7 +210,7 @@ private fun RecipeCard(r: Recipe) {
         Column(Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    r.title, fontSize = 20.sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Serif,
+                    (r.num?.let { "#$it  " } ?: "") + r.title, fontSize = 20.sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Serif,
                     color = Tx, modifier = Modifier.weight(1f, fill = false),
                 )
                 if (r.rating > 0) {
