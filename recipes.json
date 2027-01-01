@@ -1305,18 +1305,18 @@
   "category": "Sałatki",
   "id": "surowka-z-kiszonej-kapusty",
   "ingredients": [
-   "Kiszona kapusta – spora garść",
-   "Marchewka – ¼ małej (opcjonalnie)",
+   "Kiszona kapusta – 400 g",
+   "Marchewka – 100 g (opcjonalnie)",
    "Drobno posiekana cebula – łyżka (opcjonalnie)",
-   "Olej rzepakowy – łyżeczka",
+   "Olej rzepakowy – 10 ml",
    "Posiekana natka pietruszki lub koperek – łyżeczka"
   ],
   "kcal": {
-   "note": "Cała potrawa to 1 porcja.",
-   "per100": 56,
-   "total": 75,
+   "note": "Cała potrawa to 1 porcja (wg własnych ilości).",
+   "per100": 39,
+   "total": 205,
    "unit": "g",
-   "weight": 135
+   "weight": 523
   },
   "notes": "Z książki „Detoks cukrowy”, s. 106.",
   "num": 44,
@@ -1335,18 +1335,18 @@
   "category": "Dania główne",
   "id": "brokuly-z-feta-i-slonecznikiem",
   "ingredients": [
-   "Ugotowane brokuły – miseczka",
-   "Ser typu feta – ok. 30 g",
-   "Pestki słonecznika – 1–2 łyżki",
-   "Oliwa – łyżeczka",
+   "Ugotowane brokuły – 300 g",
+   "Ser typu feta – 125 g",
+   "Pestki słonecznika – 15 g",
+   "Oliwa – 5 ml",
    "Oregano, pieprz"
   ],
   "kcal": {
-   "note": "Cała potrawa to 1 porcja.",
-   "per100": 132,
-   "total": 265,
+   "note": "Cała potrawa to 1 porcja (wg własnych ilości).",
+   "per100": 127,
+   "total": 565,
    "unit": "g",
-   "weight": 200
+   "weight": 445
   },
   "notes": "Z książki „Detoks cukrowy” (rozdział „Warzywa w roli głównej”).",
   "num": 45,
