@@ -1577,5 +1577,138 @@
   "tags": [],
   "time": "ok. 30 min",
   "title": "Kasza gryczana na słono z jarzynami"
+ },
+ {
+  "category": "Śniadania",
+  "id": "owsianka-z-mozzarella-i-pomidorami",
+  "ingredients": [
+   "Płatki owsiane – 50 g",
+   "Woda – ok. 200 ml",
+   "Mozzarella (zwykła lub light) – 60 g",
+   "Pomidorki koktajlowe – garść",
+   "Świeża bazylia – 2–3 listki",
+   "Oliwa z oliwek – 1 łyżeczka",
+   "Sól i pieprz"
+  ],
+  "kcal": {
+   "note": "Z mozzarellą zwykłą. Z wersją light ok. 345 kcal.",
+   "per100": 107,
+   "total": 395,
+   "unit": "g",
+   "weight": 370
+  },
+  "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.\nIlość wody (ok. 200 ml) dobrałem sam.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "source": "https://dieta-sportowca.pl/2019/01/owsianka-wytrawna-na-5-sposobow-dla-sportowca/",
+  "steps": [
+   "Ugotuj płatki w wodzie z solą i pieprzem na wolnym ogniu. W razie potrzeby dolej wody.",
+   "Pomidorki przekrój na pół i podsmaż na oliwie z odrobiną soli.",
+   "Połącz owsiankę z pomidorami i bazylią.",
+   "Na wierzchu połóż porwaną mozzarellę."
+  ],
+  "tags": [],
+  "title": "Owsianka wytrawna z mozzarellą i pomidorami"
+ },
+ {
+  "category": "Śniadania",
+  "id": "omlet-owsiany-ze-szpinakiem-i-pomidorem",
+  "ingredients": [
+   "Płatki owsiane – 50 g",
+   "Jajka – 2",
+   "Pomidorki koktajlowe – garść",
+   "Świeży szpinak – garść",
+   "Oliwa z oliwek – 1 łyżeczka",
+   "Sól, pieprz, wędzona papryka",
+   "Czosnek – opcjonalnie",
+   "Do podania: ser feta lub mozzarella, dip (np. ketchup lub ajvar)"
+  ],
+  "kcal": {
+   "note": "Bez sera i dipu.",
+   "per100": 162,
+   "total": 405,
+   "unit": "g",
+   "weight": 250
+  },
+  "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.\nWyliczenie bez sera. 30 g fety dodaje ok. 80 kcal.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "source": "https://dieta-sportowca.pl/2019/01/owsianka-wytrawna-na-5-sposobow-dla-sportowca/",
+  "steps": [
+   "Namocz płatki w wodzie (tyle, żeby je przykryć), następnie zmiksuj z jajkami i przyprawami. Opcjonalnie dodaj szpinak.",
+   "Rozgrzej patelnię teflonową posmarowaną oliwą i wylej ciasto.",
+   "Smaż pod przykryciem ok. 3 minuty, po czym przewróć na drugą stronę. Warzywa możesz dodać od razu.",
+   "Podawaj z serem feta lub mozzarellą i dipem."
+  ],
+  "tags": [],
+  "title": "Omlet owsiany ze szpinakiem i pomidorem"
+ },
+ {
+  "category": "Śniadania",
+  "id": "indyjski-owsiano-kokosowy-dhal",
+  "ingredients": [
+   "Płatki owsiane – 50 g",
+   "Woda – ok. 200 ml",
+   "Mleczko kokosowe – 70 ml",
+   "Płatki migdałowe – 15 g",
+   "Skyr naturalny – 150 g",
+   "Szczypiorek lub kolendra – 2 łyżki",
+   "Curry, słodka papryka, suszone chilli – do smaku",
+   "Świeży imbir – kawałek",
+   "Mielony kumin – opcjonalnie",
+   "Sól"
+  ],
+  "kcal": {
+   "note": "Z mleczkiem kokosowym pełnotłustym. Z light ok. 440 kcal.",
+   "per100": 102,
+   "total": 510,
+   "unit": "g",
+   "weight": 500
+  },
+  "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.\nAutorka ostrzega, żeby z imbirem i przyprawami nie przesadzić.\nIlość wody dobrałem sam.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "source": "https://dieta-sportowca.pl/2019/01/owsianka-wytrawna-na-5-sposobow-dla-sportowca/",
+  "steps": [
+   "Ugotuj płatki w wodzie, dodaj mleczko kokosowe i gotuj do gęstości.",
+   "Dodaj przyprawy, wymieszaj i przykryj.",
+   "Płatki migdałowe podprażaj na suchej patelni z chilli i solą.",
+   "Owsiankę posyp szczypiorkiem lub kolendrą i migdałami.",
+   "Podawaj ze skyrem (lub naturalnym serkiem) dla równowagi smaku i dodatkowego białka."
+  ],
+  "tags": [],
+  "title": "Indyjski owsiano-kokosowy dhal"
+ },
+ {
+  "category": "Śniadania",
+  "id": "owsianka-szakszuka",
+  "ingredients": [
+   "Płatki owsiane – 50 g",
+   "Jajka – 2 lub tofu – 150 g",
+   "Pomidory z puszki – 200 g",
+   "Pietruszka lub szczypiorek – 2 łyżki",
+   "Oregano, bazylia, pieprz, sól",
+   "Oliwa z oliwek – 1 łyżeczka",
+   "Opcjonalnie: oliwa smakowa do polania"
+  ],
+  "kcal": {
+   "note": "Z jajkami. Z tofu (150 g) ok. 485 kcal.",
+   "per100": 129,
+   "total": 440,
+   "unit": "g",
+   "weight": 340
+  },
+  "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.",
+  "rating": 0,
+  "servings": "1 porcja",
+  "source": "https://dieta-sportowca.pl/2019/01/owsianka-wytrawna-na-5-sposobow-dla-sportowca/",
+  "steps": [
+   "Podsmaż pomidory na oliwie i dopraw.",
+   "Dodaj płatki i duś razem.",
+   "Pod koniec wbij jajka. Jeśli używasz tofu, podsmaż je wcześniej i duś z pomidorami.",
+   "Przełóż do miski, posyp zieleniną i opcjonalnie polej oliwą smakową."
+  ],
+  "tags": [],
+  "title": "Śniadaniowa owsianka w stylu szakszuki"
  }
 ]
