@@ -1702,7 +1702,7 @@
   "id": "indyjski-owsiano-kokosowy-dhal",
   "ingredients": [
    "Płatki owsiane – 50 g",
-   "Woda – ok. 200 ml",
+   "Woda – 150 ml",
    "Mleczko kokosowe – 70 ml",
    "Płatki migdałowe – 15 g",
    "Skyr naturalny – 150 g",
@@ -1714,12 +1714,12 @@
   ],
   "kcal": {
    "note": "Z mleczkiem kokosowym pełnotłustym. Z light ok. 440 kcal.",
-   "per100": 102,
+   "per100": 113,
    "total": 510,
    "unit": "g",
-   "weight": 500
+   "weight": 450
   },
-  "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.\nAutorka ostrzega, żeby z imbirem i przyprawami nie przesadzić.\nIlość wody dobrałem sam.",
+  "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.\nAutorka ostrzega, żeby z imbirem i przyprawami nie przesadzić.\nIlość wody (150 ml) wg własnych proporcji.",
   "num": 55,
   "rating": 0,
   "servings": "1 porcja",
@@ -1731,7 +1731,9 @@
    "Owsiankę posyp szczypiorkiem lub kolendrą i migdałami.",
    "Podawaj ze skyrem (lub naturalnym serkiem) dla równowagi smaku i dodatkowego białka."
   ],
-  "tags": [],
+  "tags": [
+   "Spróbowane"
+  ],
   "title": "Indyjski owsiano-kokosowy dhal"
  },
  {
