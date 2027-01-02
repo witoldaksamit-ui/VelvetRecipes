@@ -45,13 +45,6 @@
   "title": "Krupnik"
  },
  {
-  "category": "Zupy",
-  "id": "zupa-cukiniowa",
-  "notes": "Przepis do uzupełnienia.",
-  "num": 3,
-  "title": "Zupa cukiniowa"
- },
- {
   "category": "Kuchnia indyjska",
   "id": "chana-masala",
   "ingredients": [
@@ -148,13 +141,13 @@
   "ingredients": [
    "Płatki (owsiane, gryczane, orkiszowe lub jaglane) – 100 g – 360 kcal",
    "Erytrytol – 2 łyżki",
-   "Woda – 180 ml",
+   "Napój kokosowy – 180 ml (36 kcal, czyli 20 kcal/100 ml)",
    "Dodatki (kcal/100 g): banan 90, daktyle 300, orzechy 600, len 500, sezam 600, chia 450, owoce liofilizowane ~350, truskawki mrożone 30, maliny mrożone 50, borówki mrożone 60, skyr 70, low carb 45, dżem 6 kcal 30, mango 60, sok zagęszczony 0"
   ],
   "kcal": {
-   "note": "Sama baza (100 g płatków z wodą). Dodatki doliczasz wg listy kcal/100 g.",
-   "per100": 129,
-   "total": 360,
+   "note": "Sama baza (100 g płatków z napojem kokosowym 20 kcal/100 ml). Dodatki doliczasz wg listy kcal/100 g.",
+   "per100": 141,
+   "total": 396,
    "unit": "g",
    "weight": 280
   },
@@ -167,24 +160,24 @@
   "id": "manna",
   "ingredients": [
    "Manna – 50 g – 180 kcal",
-   "Mleko / napój kokosowy / napój owsiany – 250 ml (odpowiednio 120 / 50 / 120 kcal)",
+   "Napój kokosowy – 250 ml (50 kcal, czyli 20 kcal/100 ml)",
    "Erytrytol – 30 g"
   ],
   "kcal": {
-   "note": "Wersja na mleku 40 kcal/100 ml, bez dodatków. Na napoju kokosowym ok. 230 kcal, na owsianym ok. 300 kcal.",
-   "per100": 93,
-   "total": 280,
+   "note": "Na napoju kokosowym 20 kcal/100 ml, bez dodatków.",
+   "per100": 77,
+   "total": 230,
    "unit": "g",
    "weight": 300
   },
   "notes": "Warianty na 400 kcal:\n• Manna 50 g + napój kokosowy 250 ml + banan 80 g + orzechy (np. pistacje) 10 g + daktyle 15 g\n• Manna 70 g + napój kokosowy 350 ml + banan + pół łyżeczki cynamonu\n• Manna z jabłkiem i cynamonem",
   "num": 8,
   "steps": [
-   "Mannę i erytrytol wsypać do zimnego mleka/napoju i wymieszać.",
+   "Mannę i erytrytol wsypać do zimnego napoju kokosowego i wymieszać.",
    "Podgrzewać na średnim ogniu przez 7 min, mieszając, aż zgęstnieje.",
    "Wsypać dodatki (słonecznik, daktyle, banan, orzechy, …) i wymieszać."
   ],
-  "title": "Manna"
+  "title": "Manna - baza"
  },
  {
   "category": "Śniadania",
@@ -224,20 +217,6 @@
   "title": "Galaretki warzywne"
  },
  {
-  "category": "Przekąski słone",
-  "id": "muffinki-ze-szpinaku",
-  "notes": "Przepis do uzupełnienia.",
-  "num": 12,
-  "title": "Muffinki ze szpinaku"
- },
- {
-  "category": "Przekąski słone",
-  "id": "muffinki-z-kalafiora",
-  "notes": "Przepis do uzupełnienia.",
-  "num": 13,
-  "title": "Muffinki z kalafiora"
- },
- {
   "category": "Przekąski słodkie",
   "id": "karmel-z-erytrytolu",
   "notes": "Przepis do uzupełnienia.",
@@ -250,13 +229,6 @@
   "notes": "Przepis do uzupełnienia.",
   "num": 15,
   "title": "Karmel z masła orzechowego i daktyli"
- },
- {
-  "category": "Ciasta",
-  "id": "szybkie-ciasto-jogurtowe",
-  "notes": "Przepis do uzupełnienia.",
-  "num": 17,
-  "title": "Szybkie ciasto jogurtowe"
  },
  {
   "category": "Napoje",
@@ -274,6 +246,10 @@
    "weight": 300
   },
   "num": 19,
+  "rating": 3,
+  "tags": [
+   "Spróbowane"
+  ],
   "title": "Mango lassi"
  },
  {
@@ -352,48 +328,6 @@
   ],
   "time": "15–20 min",
   "title": "Chrupiąca ciecierzyca z airfryera"
- },
- {
-  "category": "Przekąski słone",
-  "id": "steki-z-kalafiora-z-airfryera",
-  "ingredients": [
-   "Świeży kalafior – 1 średnia główka (z niej wyjdą 2–3 pełne steki)",
-   "Oliwa z oliwek lub olej rzepakowy – 2–3 łyżki",
-   "Wędzona papryka słodka – 1 łyżeczka",
-   "Czosnek granulowany – 1 łyżeczka",
-   "Cebula granulowana – ½ łyżeczki",
-   "Kurkuma lub curry – ½ łyżeczki (dla złotego koloru)",
-   "Sól – ½ łyżeczki",
-   "Świeżo mielony pieprz – ½ łyżeczki",
-   "Świeża natka pietruszki lub kolendra – do posypania po upieczeniu"
-  ],
-  "kcal": {
-   "each": 200,
-   "eachLabel": "stek (średnio, z 2–3 steków)",
-   "note": "Przy 2,5 łyżki oleju; bez sosu do podania.",
-   "per100": 77,
-   "total": 500,
-   "unit": "g",
-   "weight": 650
-  },
-  "notes": "Klucz do sukcesu: kalafiora kroić przez sam środek wraz z głąbem – dzięki temu plastry nie rozpadają się przy przekładaniu i pieczeniu.\nPomysły na podanie:\n• Z sosem tahini: gorące steki polać sosem z pasty sezamowej, soku z cytryny, ciepłej wody i odrobiny czosnku.\n• Z dipem czosnkowym: gęsty jogurt grecki wymieszany z koperkiem i przeciśniętym ząbkiem czosnku.\n• W wersji zapiekanej: na 3 minuty przed końcem pieczenia posypać wierzch startym parmezanem, cheddarem lub wegańskim serem.",
-  "num": 22,
-  "remarks": "Czas pieczenia jest za krótki – piec dłużej i sprawdzić, czy są miękkie.",
-  "servings": "2–3 steki",
-  "steps": [
-   "Przygotowanie kalafiora: usunąć zewnętrzne zielone liście, ale zostawić twardy głąb na spodzie. Opłukać kalafiora i dokładnie osuszyć ręcznikiem papierowym.",
-   "Krojenie w plastry: postawić kalafiora głąbem do dołu na desce. Ostrym nożem przekroić go pionowo na pół, a następnie z każdej połówki odciąć plaster o grubości ok. 2–2,5 cm. Różyczki, które odpadną z boków, zachować i upiec obok steków.",
-   "Marynata: w małej miseczce wymieszać oliwę z wędzoną papryką, czosnkiem, cebulą, kurkumą, solą i pieprzem na jednolitą pastę.",
-   "Smarowanie: ułożyć plastry kalafiora w koszu airfryera w jednej warstwie, żeby na siebie nie nachodziły. Pędzelkiem dokładnie posmarować je marynatą z obu stron.",
-   "Pieczenie: piec w 180°C przez 15–18 minut. W połowie czasu ostrożnie przewrócić steki na drugą stronę szeroką łopatką.",
-   "Sprawdzenie: kalafior jest gotowy, gdy brzegi są mocno przyrumienione i chrupiące, a środek bez problemu daje się nakłuć widelcem. Posypać natką pietruszki lub kolendrą."
-  ],
-  "tags": [
-   "Airfryer",
-   "Do spróbowania"
-  ],
-  "time": "15–18 min pieczenia",
-  "title": "Steki z kalafiora z airfryera"
  },
  {
   "category": "Przekąski słone",
@@ -669,6 +603,8 @@
   },
   "notes": "Jeśli domek ma być tylko do ozdoby, możesz w ogóle pominąć sodę – wtedy ciasto jeszcze mniej rośnie.\nZ resztek ciasta wytnij drobne ozdoby.\nTrzymaj domek z dala od kuchni, bo wilgoć zmiękcza piernik.",
   "num": 29,
+  "rating": 2,
+  "remarks": "Przy pieczeniu ciasto trochę wyrasta i zniekształca się.",
   "servings": "średni domek, ok. 15 × 20 cm",
   "steps": [
    "Podgrzej miód: w garnku podgrzewaj miód, cukier i masło, mieszając, aż cukier się rozpuści. Nie doprowadzaj do wrzenia. Odstaw, żeby masa przestygła do letniej.",
@@ -683,7 +619,7 @@
   ],
   "tags": [
    "Domek z piernika",
-   "Do spróbowania"
+   "Spróbowane"
   ],
   "time": "30 min + schładzanie (noc) + 10–15 min pieczenia + 24 h suszenia",
   "title": "Piernik konstrukcyjny na domek"
@@ -724,6 +660,9 @@
    "Dodać pokruszone herbatniki, cynamon i bakalie. Wymieszać i odstawić na ok. 15 minut. Jeśli masa jest zbyt sucha, dodać odrobinę mleka; jeśli za rzadka, dosypać herbatników.",
    "Łyżeczką nabierać porcje i formować kulki o średnicy ok. 3 cm. Połowę obtoczyć w kakao, resztę w wiórkach kokosowych.",
    "Przełożyć kulki do pojemnika i schładzać w lodówce co najmniej godzinę, aż masło stwardnieje."
+  ],
+  "tags": [
+   "Do spróbowania"
   ],
   "time": "25–30 min gotowania maku + 15 min odpoczynku + min. 1 h schładzania",
   "title": "Świąteczne kulki makowe bez pieczenia"
@@ -876,6 +815,7 @@
   },
   "notes": "Podawaj z ciemnym pieczywem, korniszonami, żurawiną lub chrzanem z burakiem.\nWersja z fasolą: zamiast soczewicy 2 puszki białej lub czerwonej fasoli (ok. 480 g po odsączeniu), rozgnieć widelcem i dodaj więcej płatków owsianych (ok. 100 g), piecz tak samo.\nWersja wegańska: jajka zastąp 2 łyżkami mielonego siemienia lnianego wymieszanego z 6 łyżkami wody.\nPrzechowuj w lodówce 4–5 dni, można zamrozić w plastrach.\nPrzepis ułożony na podstawie kilku sprawdzonych przepisów na pasztet z soczewicy (m.in. eglos.pl, Winiary) z dodatkiem orzechów.",
   "num": 34,
+  "rating": 3,
   "servings": "keksówka ok. 25 cm, ok. 10 plastrów",
   "steps": [
    "Soczewicę opłukaj na sitku i ugotuj w ok. 2,5 szklankach lekko osolonej wody przez 10–15 minut, aż będzie miękka i wchłonie wodę. Odcedź, jeśli zostanie płyn, i ostudź.",
@@ -887,6 +827,9 @@
    "Przełóż masę do keksówki wyłożonej papierem do pieczenia, wyrównaj wierzch i posmaruj oliwą.",
    "Piecz w 180°C (góra–dół) przez 45–50 minut, aż wierzch się zetnie i lekko zrumieni, a patyczek wbity w środek będzie suchy.",
    "Całkowicie ostudź w formie, najlepiej schłodź przez noc w lodówce, dopiero wtedy wyjmij i kroj na plastry."
+  ],
+  "tags": [
+   "Spróbowane"
   ],
   "time": "ok. 30 min przygotowania + 45–50 min pieczenia + wystudzenie (najlepiej przez noc)",
   "title": "Pasztet z soczewicy z orzechami włoskimi"
@@ -928,6 +871,7 @@
   },
   "notes": "Jeśli ciasto kruche się nie skleja, dodaj łyżkę lodowatej wody albo płaską łyżkę kwaśnej śmietany 18%.\nPrzy gotowym zmielonym maku użyj mniej, ok. 350 g, i dokładnie odciśnij go w gazie.\nMasę możesz wzbogacić 2 łyżkami dżemu lub amaretto. Bakalie możesz zastąpić żurawiną, suszoną wiśnią, daktylami, figami lub morwą.\nCiasto zachowuje świeżość 2 dni w temperaturze pokojowej, potem do 5 dni w lodówce (przed podaniem poczekaj ok. 2 godziny). Można je mrozić.\nGotowe ciasto waży ok. 2,7 kg, około 427 kcal na 100 g (wg autorki).",
   "num": 35,
+  "rating": 3,
   "servings": "forma 24 × 34 cm",
   "source": "https://aniagotuje.pl/przepis/makowiec-na-kruchym-spodzie",
   "steps": [
@@ -940,6 +884,9 @@
    "Wyłóż masę na podpieczony spód i wyrównaj. Zimne ciasto z mniejszej części zetrzyj na tarce i rozsyp równomiernie na wierzchu.",
    "Piecz ok. 50 minut (maks. 55) w 180°C, góra–dół, nieco poniżej środkowej półki, do lekkiego zarumienienia wierzchu. Nie sprawdzaj patyczkiem. Wyłącz piekarnik i od razu wyjmij ciasto.",
    "Po ostudzeniu polej lukrem z cukru pudru i soku, a na wierzchu ułóż kawałki kandyzowanej skórki."
+  ],
+  "tags": [
+   "Spróbowane"
   ],
   "time": "ok. 2,5 godz. (w tym schładzanie ciasta) + 15 min podpiekania spodu + ok. 50 min pieczenia w 180°C",
   "title": "Makowiec na kruchym spodzie"
@@ -974,6 +921,7 @@
   },
   "notes": "Wersja bez buraków: pominąłem warstwę buraków z oryginalnego przepisu i o łyżkę zmniejszyłem ilość majonezu oraz jogurtu. Sałatka jest jaśniejsza i mniej słodka. Zamiast buraków możesz dodać warstwę ugotowanego, startego korzenia pietruszki (autorka oryginału to dopuszcza).\nWarzywa (ziemniaki i marchew) możesz ugotować dzień wcześniej i trzymać w osobnych pojemnikach. Przed układaniem muszą być całkiem zimne.\nJeśli używasz solonych filetów, namocz je w zimnej wodzie na kilka godzin, wymieniając wodę mniej więcej co godzinę. Filety z zalewy octowej dadzą wyraźnie bardziej kwaśny smak.\nJeśli cebula jest bardzo ostra, przepłucz ją chwilę zimną wodą i dobrze osusz.\nNie zastępuj majonezu w całości jogurtem. Najlepiej łączyć je tak jak w przepisie.\nZioła dodaj tuż przed podaniem, jeśli sałatka będzie stała dłużej. Przechowuj ją szczelnie zamkniętą w lodówce i zjedz w ciągu 2 dni (maks. 3). Nie mrozić.",
   "num": 36,
+  "rating": 3,
   "servings": "ok. 8 porcji, szklane naczynie o średnicy ok. 20 cm i wysokości 12 cm",
   "source": "https://aniagotuje.pl/przepis/sledzie-pod-pierzynka",
   "steps": [
@@ -985,8 +933,11 @@
    "Jajka ugotuj na twardo (ok. 8–9 minut), obierz, zetrzyj na grubej tarce i ułóż na ogórkach. Posyp startym żółtym serem.",
    "Udekoruj szczypiorkiem i natką pietruszki. Wstaw do lodówki na co najmniej kilka godzin, najlepiej na noc, i podawaj dobrze schłodzone."
   ],
+  "tags": [
+   "Spróbowane"
+  ],
   "time": "ok. 1 godz. + chłodzenie (minimum kilka godzin, najlepiej całą noc)",
-  "title": "Śledzie pod pierzynką bez buraków"
+  "title": "Śledzie pod pierzynką"
  },
  {
   "category": "Dania główne",
@@ -1294,14 +1245,14 @@
   },
   "notes": "Z książki „Detoks cukrowy”, s. 106.",
   "num": 44,
-  "rating": 0,
+  "rating": 3,
   "servings": "1 porcja",
   "steps": [
    "Marchewkę umyj, obierz i zetrzyj na tarce.",
    "Składniki dokładnie wymieszaj."
   ],
   "tags": [
-   "Do spróbowania"
+   "Spróbowane"
   ],
   "title": "Surówka z kiszonej kapusty"
  },
@@ -1493,78 +1444,11 @@
    "Na osobnej patelni z odrobiną oleju usmaż jajko do wybranego stopnia ścięcia żółtka i oprósz solą.",
    "Owsiankę przełóż do miseczki, dodaj warzywa i jajko, posyp dymką i sezamem. Podawaj od razu."
   ],
-  "tags": [],
+  "tags": [
+   "Do spróbowania"
+  ],
   "time": "15 min przygotowania + 15 min gotowania",
   "title": "Wytrawna owsianka z jajkiem sadzonym, szpinakiem i pieczarkami"
- },
- {
-  "category": "Śniadania",
-  "id": "owsianka-ze-szpinakiem-i-jajkiem",
-  "ingredients": [
-   "Płatki owsiane – ½ szklanki (ok. 45 g)",
-   "Woda – ok. 250 ml",
-   "Szpinak – 8 łyżek (ok. 80 g)",
-   "Jajko – 1",
-   "Olej lub masło do smażenia – 1 łyżeczka (jeśli jajko sadzone)",
-   "Sól i pieprz"
-  ],
-  "kcal": {
-   "note": "Z jajkiem sadzonym na łyżeczce oleju. Cała potrawa to 1 porcja.",
-   "per100": 88,
-   "total": 300,
-   "unit": "g",
-   "weight": 340
-  },
-  "notes": "Przepis z innerbuddies.com. Źródło nie podaje ilości wody, więc przyjąłem 250 ml na ½ szklanki płatków. Przy gęstszej owsiance dolewaj wody po trochu.\nDobrze pasuje szczypta chili, trochę sera feta albo sezam.",
-  "num": 50,
-  "rating": 0,
-  "servings": "1 porcja",
-  "source": "https://www.innerbuddies.com/pl/pages/recipe/savory-oat-bowl-with-spinach-and-egg",
-  "steps": [
-   "W rondlu połącz płatki z wodą i doprowadź do wrzenia.",
-   "Zmniejsz ogień i gotuj na wolnym ogniu ok. 5 minut, od czasu do czasu mieszając.",
-   "W tym czasie na osobnej patelni zwiędnij szpinak na średnim ogniu.",
-   "Ugotuj jajko według uznania: na twardo, w koszulce lub sadzone.",
-   "Gdy owsianka będzie kremowa, dopraw solą i pieprzem.",
-   "Przełóż owsiankę do miseczki, posyp zwiędniętym szpinakiem i ułóż jajko."
-  ],
-  "tags": [],
-  "time": "10 min przygotowania + ok. 12 min gotowania",
-  "title": "Wytrawna owsianka ze szpinakiem i jajkiem"
- },
- {
-  "category": "Śniadania",
-  "id": "owsianka-z-jajkiem-i-pieczarkami",
-  "ingredients": [
-   "Płatki owsiane – ½ szklanki (ok. 45 g)",
-   "Woda – ok. 250 ml",
-   "Pieczarki – 4 sztuki (ok. 80 g)",
-   "Jajko – 1",
-   "Oliwa z oliwek – 2 łyżeczki",
-   "Sól – szczypta, czarny pieprz – szczypta",
-   "Świeże zioła (np. szczypiorek, natka) i opcjonalnie dodatkowe warzywa"
-  ],
-  "kcal": {
-   "note": "Cała potrawa to 1 porcja.",
-   "per100": 96,
-   "total": 355,
-   "unit": "g",
-   "weight": 370
-  },
-  "notes": "Przepis z innerbuddies.com. Źródło jest niespójne: podaje 1 porcję, ale w krokach dzieli owsiankę na dwie miski, a ilości (1 filiżanka płatków, 1 jajko, 4 pieczarki, 1 łyżka oliwy) pasują raczej do dwóch porcji. Przeliczyłem je na 1 porcję. Na 2 porcje podwój składniki.\nSzczypta soli i pieprzu jest w składnikach, ale źródło nie mówi, kiedy ją dodać.",
-  "num": 51,
-  "rating": 0,
-  "servings": "1 porcja",
-  "source": "https://www.innerbuddies.com/pl/pages/recipe/savory-oatmeal-with-egg-and-mushrooms",
-  "steps": [
-   "Płatki ugotuj w wodzie zgodnie z instrukcją na opakowaniu, aż będą kremowe. Dopraw solą i pieprzem.",
-   "Pieczarki pokrój. Na patelni rozgrzej oliwę na średnim ogniu i smaż pieczarki, aż nabiorą złocistobrązowego koloru.",
-   "Na drugiej patelni usmaż jajko tak, jak lubisz.",
-   "Owsiankę przełóż do miseczki. Na wierzchu ułóż smażone pieczarki, jajko i zioła, a jeśli chcesz, dodatkowe warzywa."
-  ],
-  "tags": [],
-  "time": "15 min przygotowania + 15 min gotowania",
-  "title": "Wytrawna owsianka z jajkiem i pieczarkami"
  },
  {
   "category": "Śniadania",
@@ -1636,7 +1520,9 @@
    "Połącz owsiankę z pomidorami i bazylią.",
    "Na wierzchu połóż porwaną mozzarellę."
   ],
-  "tags": [],
+  "tags": [
+   "Do spróbowania"
+  ],
   "title": "Owsianka wytrawna z mozzarellą i pomidorami"
  },
  {
@@ -1670,7 +1556,9 @@
    "Smaż pod przykryciem ok. 3 minuty, po czym przewróć na drugą stronę. Warzywa możesz dodać od razu.",
    "Podawaj z serem feta lub mozzarellą i dipem."
   ],
-  "tags": [],
+  "tags": [
+   "Do spróbowania"
+  ],
   "title": "Omlet owsiany ze szpinakiem i pomidorem"
  },
  {
@@ -1742,7 +1630,9 @@
    "Pod koniec wbij jajka. Jeśli używasz tofu, podsmaż je wcześniej i duś z pomidorami.",
    "Przełóż do miski, posyp zieleniną i opcjonalnie polej oliwą smakową."
   ],
-  "tags": [],
+  "tags": [
+   "Do spróbowania"
+  ],
   "title": "Śniadaniowa owsianka w stylu szakszuki"
  }
 ]
