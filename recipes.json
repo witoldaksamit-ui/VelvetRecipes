@@ -218,13 +218,6 @@
  },
  {
   "category": "Przekąski słodkie",
-  "id": "karmel-z-erytrytolu",
-  "notes": "Przepis do uzupełnienia.",
-  "num": 14,
-  "title": "Karmel z erytrytolu"
- },
- {
-  "category": "Przekąski słodkie",
   "id": "karmel-z-masla-orzechowego-i-daktyli",
   "notes": "Przepis do uzupełnienia.",
   "num": 15,
@@ -694,6 +687,7 @@
   },
   "notes": "Moja wersja przepisu z aniagotuje.pl.\nMiód najlepiej dodawać, gdy napar jest już gorący, ale nie wrzący.\nZamiast czarnej herbaty możesz użyć rooibosu, zielonej lub owocowej (różne herbaty parzy się w różnych temperaturach).\nPo wypiciu części możesz dolać wrzątku i delikatnie rozgnieść owoce, żeby oddały resztę aromatu.",
   "num": 31,
+  "rating": 3,
   "source": "https://aniagotuje.pl/przepis/herbata-zimowa",
   "steps": [
    "Umyj pomarańczę i cytrynę i pokrój je w plasterki. Imbir obierz i pokrój.",
@@ -1061,7 +1055,7 @@
   },
   "notes": "Brownie najlepsze jest wilgotne w środku, więc sprawdzenie patyczkiem może sugerować, że jest niedopieczone. Nie przepiekaj.\nOrzechy dodawaj na końcu, razem z mąką.\nPrzepis z kwestiasmaku.com.",
   "num": 39,
-  "rating": 0,
+  "rating": 3,
   "servings": "20 porcji, mała forma ok. 21 × 28 cm",
   "source": "https://www.kwestiasmaku.com/desery/ciasta/czekoladowe_brownie/przepis.html",
   "steps": [
