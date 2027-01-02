@@ -80,6 +80,7 @@
   },
   "notes": "Gotowe danie: 1000 g, 83 kcal/100 g, razem 830 kcal.",
   "num": 4,
+  "rating": 3,
   "servings": "1000 g gotowego dania",
   "steps": [
    "Cebulę kroimy w drobną kosteczkę, imbir i czosnek obieramy i ścieramy na drobnych oczkach tarki.",
@@ -88,6 +89,9 @@
    "Mieszamy przez 2 minuty, pilnując, aby przyprawy się nie spaliły; można obniżyć nieco gaz palnika.",
    "Na patelnię dodajemy ciecierzycę, pomidory krojone z puszki, wodę oraz łyżkę cukru. Gotujemy pod przykryciem na małym ogniu (trójka–czwórka) przez 15 minut, a następnie zdejmujemy pokrywkę i gotujemy jeszcze 5–7 minut.",
    "Doprawiamy solą i pieprzem i podajemy z ryżem, limonką i ewentualnie świeżymi listkami kolendry."
+  ],
+  "tags": [
+   "Spróbowane"
   ],
   "title": "Chana masala"
  },
@@ -119,11 +123,15 @@
    "weight": 730
   },
   "num": 5,
+  "rating": 3,
   "steps": [
    "Kalafior dzielimy na małe różyczki i gotujemy, ale nie rozgotowujemy. Każdy ziemniak dzielimy na cztery części i gotujemy, ale nie rozgotowujemy. Tajską papryczkę chili i kolendrę szatkujemy, a imbir i czosnek drobno kroimy.",
    "W garnku lub na patelni rozgrzewamy tłuszcz. Dodajemy ziarna kuminu, asafetydę, mieloną kolendrę, kurkumę, imbir, czosnek i tajską papryczkę chili. Smażymy 1–2 minuty, ciągle mieszając.",
    "Dodajemy kalafior i ziemniaki, a następnie mieloną papryczkę chili, suszone liście kozieradki, sól według uznania i mieszamy 4–5 minut.",
    "Wlewamy sok z limonki, wsypujemy garam masalę i mieszamy."
+  ],
+  "tags": [
+   "Spróbowane"
   ],
   "title": "Aloo Gobhi"
  },
@@ -183,23 +191,23 @@
   "id": "chia",
   "ingredients": [
    "Chia – 25 g – 110 kcal",
-   "Mleko / napój kokosowy / napój owsiany – 125 ml (odpowiednio 30 / 25 / 30 kcal)",
+   "Napój kokosowy – 125 ml (25 kcal, czyli 20 kcal/100 ml)",
    "Erytrytol – 30 g"
   ],
   "kcal": {
-   "note": "Wersja na mleku 40 kcal/100 ml, bez dodatków. Na napoju kokosowym ok. 135 kcal, na owsianym ok. 170 kcal.",
-   "per100": 107,
-   "total": 160,
+   "note": "Na napoju kokosowym 20 kcal/100 ml, bez dodatków.",
+   "per100": 90,
+   "total": 135,
    "unit": "g",
    "weight": 150
   },
   "notes": "Warianty na 400 kcal:\n• Chia 25 g + napój kokosowy 125 ml + erytrytol 15 g + manna 50 g + napój kokosowy 250 ml + erytrytol 15 g + daktyle 15 g\n• Chia 45 g + napój kokosowy 230 ml + low carb + banan",
   "num": 9,
   "steps": [
-   "Chia wsypać do mleka/napoju i dobrze wymieszać.",
+   "Chia wsypać do napoju kokosowego i dobrze wymieszać.",
    "Odstawić na min. 3 h i w międzyczasie wymieszać."
   ],
-  "title": "Chia"
+  "title": "Chia - baza"
  },
  {
   "category": "Przekąski słone",
@@ -244,49 +252,11 @@
   "title": "Karmel z masła orzechowego i daktyli"
  },
  {
-  "category": "Przekąski słodkie",
-  "id": "galaretki-warstwowe",
-  "notes": "Przepis do uzupełnienia.",
-  "num": 16,
-  "title": "Galaretki warstwowe"
- },
- {
   "category": "Ciasta",
   "id": "szybkie-ciasto-jogurtowe",
   "notes": "Przepis do uzupełnienia.",
   "num": 17,
   "title": "Szybkie ciasto jogurtowe"
- },
- {
-  "category": "Ciasta",
-  "id": "kaszak-wersja-1",
-  "ingredients": [
-   "Kasza manna – 85 g – 300 kcal",
-   "Napój kokosowy – 420 ml – 85 kcal",
-   "Erytrytol – 100 g",
-   "Daktyle – 30 g – 100 kcal",
-   "Słonecznik – 10 g – 60 kcal",
-   "Żelatyna – 20 g – 75 kcal",
-   "Galaretka kiwi – gotowa w proszku"
-  ],
-  "kcal": {
-   "note": "Wg notatki (700 kcal). Masa zależy od ilości wody w galaretce.",
-   "per100": 78,
-   "total": 700,
-   "unit": "g",
-   "weight": 900
-  },
-  "notes": "Razem: 700 kcal.\nUlepszenia:\n• Można bez słonecznika\n• Użyć żelatyny bezkalorycznej (agar)\n• Użyć galaretki bezkalorycznej\n• Mannę zblendować z bananem",
-  "num": 18,
-  "steps": [
-   "Przygotować kaszę mannę na napoju kokosowym z erytrytolem wg przepisu bazowego.",
-   "Dodać pokrojone daktyle i słonecznik.",
-   "Dodać żelatynę rozpuszczoną we wrzątku.",
-   "Zblendować.",
-   "Przygotować galaretkę z proszku.",
-   "Wylać galaretkę na wierzch."
-  ],
-  "title": "Kaszak wersja 1"
  },
  {
   "category": "Napoje",
@@ -543,7 +513,8 @@
    "Podawać z masłem orzechowym i malinami."
   ],
   "tags": [
-   "Owsianka"
+   "Owsianka",
+   "Do spróbowania"
   ],
   "time": "15 min (5 min przygotowania + 5–7 min gotowania)",
   "title": "Budyniowa owsianka z owocami"
@@ -816,6 +787,7 @@
    "weight": 170
   },
   "num": 32,
+  "rating": 3,
   "steps": [
    "Odsącz tofu: owiń kostkę w ręcznik papierowy i przyciśnij czymś ciężkim na 15 minut. Pokrój w kostkę.",
    "Wymieszaj tofu z sosem sojowym i olejem.",
@@ -824,7 +796,7 @@
   ],
   "tags": [
    "Airfryer",
-   "Do spróbowania"
+   "Spróbowane"
   ],
   "time": "15 min odsączania + 12–15 min pieczenia w 200°C",
   "title": "Chrupiące tofu"
@@ -1046,7 +1018,7 @@
   },
   "notes": "Przepis połączony z trzech źródeł: baza i warzywa z aniagotuje.pl, zawijanie w folię i marynowanie z qchenne-inspiracje.pl, wskazówki jak nie wysuszyć ryby z tikkatango.pl.\nPodawanie: kasza kuskus, brązowy ryż, ziemniaki lub pieczywo; do tego sałata, rzodkiewka i ogórek.\nWariant z sosem: sos z dna naczynia zagotuj na patelni ze śmietanką 30%, odrobiną skrobi, cytryną i gałką muszkatołową.\nZamiast dorsza możesz użyć mintaja (piecz ok. 10 minut dłużej) lub miruny.\nMrożone filety bez rozmrażania piecz o ok. 50% dłużej.",
   "num": 37,
-  "rating": 0,
+  "rating": 3,
   "servings": "4 porcje",
   "source": "https://aniagotuje.pl/przepis/dorsz-pieczony",
   "steps": [
@@ -1062,7 +1034,9 @@
    "Sprawdź widelcem (nie nożem, żeby nie uciekły soki): ryba ma być jednolicie biała i łatwo się rozdzielać. Wewnątrz powinna mieć ok. 63°C. Lepiej wyjąć minutę za wcześnie, bo dochodzi jeszcze po wyjęciu.",
    "Odstaw na 2 minuty, polej sosem z dna naczynia, posyp gruboziarnistą solą, skrop cytryną i posyp szczypiorkiem i resztą koperku."
   ],
-  "tags": [],
+  "tags": [
+   "Spróbowane"
+  ],
   "time": "20 min przygotowania + 30–60 min marynowania + ok. 20 min pieczenia",
   "title": "Dorsz pieczony w folii z warzywami"
  },
@@ -1350,7 +1324,7 @@
   },
   "notes": "Z książki „Detoks cukrowy” (rozdział „Warzywa w roli głównej”).",
   "num": 45,
-  "rating": 0,
+  "rating": 3,
   "servings": "1 porcja",
   "steps": [
    "Ser pokrój w kostkę lub pokrusz.",
@@ -1358,7 +1332,7 @@
    "Wymieszaj wszystkie składniki i dopraw do smaku."
   ],
   "tags": [
-   "Do spróbowania"
+   "Spróbowane"
   ],
   "title": "Brokuły z fetą i słonecznikiem"
  },
@@ -1429,7 +1403,7 @@
   },
   "notes": "Podawaj z ryżem, ziemniakami lub pieczonymi warzywami.",
   "num": 47,
-  "rating": 0,
+  "rating": 3,
   "servings": "4 porcje",
   "steps": [
    "Wymieszaj wszystkie składniki marynaty.",
@@ -1439,7 +1413,7 @@
    "Łosoś jest gotowy, gdy daje się rozdzielić widelcem, ale w środku jest jeszcze lekko wilgotny (ok. 55–60°C). Posyp ziołami i podawaj."
   ],
   "tags": [
-   "Do spróbowania"
+   "Spróbowane"
   ],
   "time": "10 min + 15–30 min marynowania + 12–15 min pieczenia",
   "title": "Łosoś z marynatą miodowo-musztardową"
@@ -1626,7 +1600,9 @@
    "Wymieszaj warzywa z kaszą.",
    "Podawaj na ciepło po odgrzaniu albo w temperaturze pokojowej, np. ze zsiadłym mlekiem. Możesz dodać ser biały, szczypiorek lub zioła."
   ],
-  "tags": [],
+  "tags": [
+   "Do spróbowania"
+  ],
   "time": "ok. 30 min",
   "title": "Kasza gryczana na słono z jarzynami"
  },
@@ -1721,7 +1697,7 @@
   },
   "notes": "Przepis z dieta-sportowca.pl („Owsianka wytrawna na 5 sposobów dla sportowca”). Źródło nie podaje liczby porcji, czasu ani kalorii. Przyjąłem 1 porcję, a kalorie policzyłem sam.\nAutorka ostrzega, żeby z imbirem i przyprawami nie przesadzić.\nIlość wody (150 ml) wg własnych proporcji.",
   "num": 55,
-  "rating": 0,
+  "rating": 3,
   "servings": "1 porcja",
   "source": "https://dieta-sportowca.pl/2019/01/owsianka-wytrawna-na-5-sposobow-dla-sportowca/",
   "steps": [

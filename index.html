@@ -33,7 +33,7 @@ summary::-webkit-details-marker{display:none}
 h3{font-size:15px;margin:16px 0 6px;color:var(--ac)}
 ul,ol{margin:0;padding-left:22px}
 li{margin-bottom:4px}
-.kcal{margin-top:14px;padding:10px 12px;background:var(--acbg,#fdebd2);border-radius:8px;font-size:15px}.kcal h3{margin:0 0 6px}.kcal .kr{display:flex;justify-content:space-between;gap:12px;padding:2px 0}.kcal .kr b{white-space:nowrap}.kcal .kn{font-size:13px;color:var(--mu,#7a6a55);margin-top:6px}
+.kcal{margin-top:14px;padding:10px 12px;background:var(--acbg,#fdebd2);border-radius:8px;font-size:15px}.kcal h3{margin:0 0 6px}.kcal .kr{display:flex;justify-content:space-between;gap:12px;padding:2px 0}.kcal .kr b{white-space:nowrap}.kn{font-size:13px;color:var(--mu,#7a6a55);margin:8px 0 2px}.kcal .kn{font-size:13px;color:var(--mu,#7a6a55);margin-top:6px}
 .note{white-space:pre-line;margin-top:14px;padding:10px 12px;background:var(--sgbg);border-radius:8px;font-size:14px}
 .rate{margin-left:10px;font-size:15px;letter-spacing:2px;color:var(--ac);white-space:nowrap}.photo{display:block;width:100%;height:auto;border-radius:10px;margin-top:14px}.remarks{white-space:pre-line;font-size:15px}
 .src{margin-top:12px;font:13px system-ui,sans-serif}.src a{color:var(--ac)}.tag.hs{background:transparent;border:1px solid var(--ac)}.chip.tg{border-style:dashed}
@@ -79,11 +79,10 @@ function render(){
     var m=el('div','m');
     if(i.category)m.appendChild(el('span','tag',i.category));
     (i.tags||[]).forEach(function(t){m.appendChild(el('span','tag hs',t))});
-    if(i.time)m.appendChild(el('span','tag s',i.time));
-    if(i.servings)m.appendChild(el('span','tag s',i.servings));
     if(m.childNodes.length)s.appendChild(m);
     d.appendChild(s);
     var b=el('div','body');
+    var inf=[];if(i.time)inf.push('Czas: '+i.time);if(i.servings)inf.push('Porcje: '+i.servings);if(inf.length)b.appendChild(el('div','kn',inf.join(' · ')));
     if(i.image&&/^(images\/[\w.-]+|https:\/\/)/.test(i.image)){var im=el('img','photo');im.src=i.image;im.alt=i.title;im.loading='lazy';b.appendChild(im)}
     if(i.ingredients&&i.ingredients.length){b.appendChild(el('h3',null,'Składniki'));var u=el('ul');i.ingredients.forEach(function(x){u.appendChild(el('li',null,x))});b.appendChild(u)}
     if(i.steps&&i.steps.length){b.appendChild(el('h3',null,'Przygotowanie'));var o=el('ol');i.steps.forEach(function(x){o.appendChild(el('li',null,x))});b.appendChild(o)}

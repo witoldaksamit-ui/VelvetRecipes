@@ -227,8 +227,6 @@ private fun RecipeCard(r: Recipe) {
             ) {
                 r.category?.let { Pill(it, Accent, AccentBg) }
                 r.tags.forEach { Pill(it, Accent, Color.Transparent, outlined = true) }
-                r.time?.let { Pill(it, Sage, SageBg) }
-                r.servings?.let { Pill(it, Sage, SageBg) }
             }
             if (open) {
                 r.image?.let {
@@ -237,6 +235,8 @@ private fun RecipeCard(r: Recipe) {
                         modifier = Modifier.padding(top = 14.dp).fillMaxWidth().clip(RoundedCornerShape(10.dp)),
                     )
                 }
+                val info = listOfNotNull(r.time?.let { "Czas: $it" }, r.servings?.let { "Porcje: $it" }).joinToString(" · ")
+                if (info.isNotEmpty()) Text(info, color = Tx, fontSize = 13.sp, modifier = Modifier.padding(top = 10.dp))
                 if (r.ingredients.isNotEmpty()) {
                     Heading("Składniki")
                     r.ingredients.forEach { Text("•  $it", color = Tx, modifier = Modifier.padding(bottom = 4.dp)) }
